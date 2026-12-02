@@ -213,7 +213,9 @@
       };
       requestAnimationFrame(loop);
     }
+    var cryA = null; /* each Guardian's own legendary cry (owner picks 3.12.2026) */
     btn.addEventListener('click', function () {
+      try { if (!cryA) cryA = new Audio('../audio/guardians/' + kind + '.mp3'); if (cryA.paused || cryA.ended) { cryA.currentTime = 0; document.dispatchEvent(new CustomEvent('kimuro-cry', { detail: cryA })); var pp = cryA.play(); if (pp && pp.catch) pp.catch(function () {}); } } catch (e) {}
       quote.classList.remove('say'); void quote.offsetWidth; quote.classList.add('say');
       if (calm || performance.now() < wakeUntil) return;
       wakeUntil = performance.now() + 3000; /* no fast repeated flashes */
