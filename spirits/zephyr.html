@@ -2,7 +2,28 @@
 <title>Zephyr, the Wind Spirit | Kimuro Tales</title><meta name="description" content="Zephyr is the Wind Spirit of the Kimuro world. She thinks fast and keeps everyone on their toes.">
 <meta property="og:title" content="Zephyr, the Wind Spirit | Kimuro Tales"><meta property="og:description" content="Zephyr is the Wind Spirit of the Kimuro world. She thinks fast and keeps everyone on their toes."><meta property="og:image" content="../img/spirits/zephyr_share.webp"><meta property="og:type" content="website">
 <link rel="icon" href="../img/favicon.png"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css"><style>
+<link rel="stylesheet" href="../style.css"><script>/* Page guard (5.12.2026): the site swaps pages without reloading (so the music never stops).
+   Every loop, timer, listener and observer a page starts is tagged with the page it belongs to,
+   and KPAGE.next() stops all of them when the visitor leaves that page. Scripts that must live on
+   (music, living backgrounds) run inside KPAGE.keep(). */
+(function(){if(window.KPAGE)return;
+var W=window,D=document,gen=0,perm=0,RAF=W.requestAnimationFrame.bind(W),CAF=W.cancelAnimationFrame.bind(W),
+ST=W.setTimeout.bind(W),SI=W.setInterval.bind(W),CT=W.clearTimeout.bind(W),CI=W.clearInterval.bind(W),
+timers=[],intervals=[],listeners=[],observers=[];
+function g(){return perm?-1:gen}
+W.requestAnimationFrame=function(cb){var my=g();return RAF(function(t){if(my===-1||my===gen)cb(t)})};
+W.setTimeout=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=ST(function(){if(my===-1||my===gen)typeof cb==='function'?cb.apply(W,a):0},ms);if(my!==-1)timers.push(id);return id};
+W.setInterval=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=SI(function(){typeof cb==='function'&&cb.apply(W,a)},ms);if(my!==-1)intervals.push(id);return id};
+[W,D].forEach(function(o){var add=o.addEventListener.bind(o);o.addEventListener=function(t,f,opt){if(g()!==-1)listeners.push([o,t,f,opt]);return add(t,f,opt)}});
+['ResizeObserver','IntersectionObserver','MutationObserver'].forEach(function(n){var C=W[n];if(!C)return;W[n]=function(cb,o){var ob=new C(cb,o);if(g()!==-1)observers.push(ob);return ob};W[n].prototype=C.prototype});
+W.KPAGE={raw:{raf:RAF,caf:CAF,setTimeout:ST},
+ keep:function(f){perm++;try{f()}finally{perm--}},
+ next:function(){gen++;timers.splice(0).forEach(CT);intervals.splice(0).forEach(CI);
+  listeners.splice(0).forEach(function(l){try{l[0].removeEventListener(l[1],l[2],l[3])}catch(e){}});
+  observers.splice(0).forEach(function(o){try{o.disconnect()}catch(e){}});
+  D.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})}};
+})();
+</script><style>
 body.spx{background:#0b0920;color:#f3ecff}
 .spx .intro{max-width:1100px;margin:0 auto;padding:0 18px}
 .beings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.beings a,.beings div{display:block;text-decoration:none;color:#f3ecff;background:rgba(255,255,255,.06);border:2px solid rgba(255,212,107,.35);border-radius:18px;padding:14px 16px}
@@ -62,7 +83,7 @@ body.spx{background:#0b0920;color:#f3ecff}
 @media(max-width:900px){.beings,.rules,.spirit-rules{grid-template-columns:1fr}}
 @media(max-width:720px){.gaterow.sgr{height:auto}.gate.sg{height:380px}}
 @media(prefers-reduced-motion:reduce){.spr,.spr .body,.spr img,.spr .pool{animation:none!important}}
-</style></head><body class="gx spx" style="--g1:#06142a;--g2:#184a7a;--g3:#a8e2ff;--mist:rgba(225,242,255,.30)"><header class="top"><div class="wrap"><a href="../index.html"><img class="logo" src="../img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="../index.html">Home</a><a href="../kimurodex.html">Kimurodex</a><a href="../lands.html">Lands</a><a href="../types.html">Types</a><a href="../guardians.html">Guardians</a><a href="../spirits.html" class=on>Spirits</a><a href="../games.html">Games</a></nav></div></header><button class="mus" type="button" data-m="../audio/music/hub.mp3" aria-pressed="false">&#127925; Music</button><main><section class="realm sx sleep" data-s="zephyr" data-name="Zephyr" data-say="Whoosh! You&#x27;re quick! I&#x27;m Zephyr. Blink and I&#x27;m gone, so you&#x27;d better keep up!" data-voice="../audio/spirits/zephyr.mp3" style="--c:#5cc0ff"><div class="art">
+</style></head><body class="gx spx" style="--g1:#06142a;--g2:#184a7a;--g3:#a8e2ff;--mist:rgba(225,242,255,.30)"><header class="top"><div class="wrap"><a href="../index.html"><img class="logo" src="../img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="../index.html">Home</a><a href="../kimurodex.html">Kimurodex</a><a href="../lands.html">Lands</a><a href="../types.html">Types</a><a href="../guardians.html">Guardians</a><a href="../spirits.html" class=on>Spirits</a><a href="../games.html">Games</a></nav></div></header><button class="mus" type="button" data-m="../audio/music/hub.mp3" aria-pressed="false">&#127925; Music</button><main><section class="realm sx sleep" data-s="zephyr" data-name="Zephyr" data-say="Whoosh! I&#x27;m Zephyr. Keep up!" data-voice="../audio/spirits/zephyr.mp3" style="--c:#5cc0ff"><div class="art">
 <picture class="rp"><source media="(max-width:720px)" srcset="../img/spirits/zephyr_land_tall.webp"><img src="../img/spirits/zephyr_land_wide.webp" alt="Gale Ridge" fetchpriority="high"></picture><div class="spr" data-wide="0.424,0.82,0.511" data-tall="0.531,0.779,0.392"><div class="pool"></div><div class="shadow"></div><div class="ring"></div><div class="body"><img class="r" src="../img/spirits/zephyr_rest.webp" alt="Zephyr"><img class="c" src="../img/spirits/zephyr_cheer.webp" alt="" loading=lazy><img class="w" src="../img/spirits/zephyr_wave.webp" alt="" loading=lazy></div><div class="zz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></div></div>
 </div><div class="mist"></div><div class="mist b"></div><canvas id="air" aria-hidden="true"></canvas><div class="veil"></div>
 <div class="tx"><span class="bd">SPIRIT &bull; NOT A KIMURO</span><h1>Zephyr</h1><div class="ep">Wind Spirit</div>
@@ -73,16 +94,17 @@ body.spx{background:#0b0920;color:#f3ecff}
 <section class="block"><h2>Keeping watch</h2><p>Zephyr keeps watch over Gale Ridge. Long ago, good Spirits scattered across all the lands to watch over them. She is one of the handful still here.</p>
 <div class="chips" style="justify-content:flex-start;margin:12px 0 0"><a class="chip" style="--c:#5cc0ff;padding:3px 14px" href="../lands.html#gale_ridge">Gale Ridge</a></div></section></div>
 <section class="block"><h2>A Spirit, not a Kimuro</h2><div class="spirit-rules"><div><b>Not a Kimuro.</b> A Spirit has no types, no evolutions and no stats. It is a different kind of being.</div><div><b>Can&#x27;t be tamed.</b> Nobody can catch or tame a Spirit. A Spirit chooses for itself.</div><div><b>It may choose you.</b> Sometimes a Spirit offers to guide a traveler. If the traveler accepts, it becomes their Guider and lends them its wisdom and its strength.</div></div></section>
-<section class="block"><h2>Kimuro of Gale Ridge</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../kimuro/fluttox.html" data-t="wind psychic" data-r="gale_ridge" data-n="fluttox windox crystalwing" style="--bg2:#89d1dc"><span class="no">#007&ndash;009</span><div class="pic sc va"><img src="../img/scenes/fluttox_1_s.webp" alt="Fluttox" loading="lazy"></div><div class="pic vc"><img src="../img/fluttox_1.png" alt="Fluttox" loading="lazy"></div><h3>Fluttox</h3><p class="cat">Crystal Fledgling - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span><span class="tag" style="--c:#F472B6"><img src="../img/type_psychic.png" alt="">Psychic</span></div></a><a class="card" href="../kimuro/chirplet.html" data-t="wind " data-r="gale_ridge" data-n="chirplet goldwing solstryx" style="--bg2:#89d1dc"><span class="no">#019&ndash;021</span><div class="pic sc va"><img src="../img/scenes/chirplet_1_s.webp" alt="Chirplet" loading="lazy"></div><div class="pic vc"><img src="../img/p/aurelion_1.webp" alt="Chirplet" loading="lazy"></div><h3>Chirplet</h3><p class="cat">Golden Song Nestling - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a><a class="card" href="../kimuro/flambat.html" data-t="fire wind" data-r="gale_ridge" data-n="flambat pyrewing pyrebat" style="--bg2:#f27259"><span class="no">#114&ndash;116</span><div class="pic sc va"><img src="../img/scenes/flambat_1_s.webp" alt="Flambat" loading="lazy"></div><div class="pic vc"><img src="../img/p/emblyn_1.webp" alt="Flambat" loading="lazy"></div><h3>Flambat</h3><p class="cat">Storm Bat Pup - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#F05A3C"><img src="../img/type_fire.png" alt="">Fire</span><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a><a class="card" href="../kimuro/sproutlet.html" data-t="grass wind" data-r="gale_ridge" data-n="sproutlet leafawk verdantyx" style="--bg2:#7cbf62"><span class="no">#396&ndash;398</span><div class="pic sc va"><img src="../img/scenes/sproutlet_1_s.webp" alt="Sproutlet" loading="lazy"></div><div class="pic vc"><img src="../img/p/verdawk_1.webp" alt="Sproutlet" loading="lazy"></div><h3>Sproutlet</h3><p class="cat">Shell Chick - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#65B447"><img src="../img/type_grass.png" alt="">Grass</span><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a></div></section>
+<section class="block"><h2>Kimuro of Gale Ridge</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../kimuro/fluttox.html" data-t="wind psychic" data-r="gale_ridge" data-n="fluttox windox crystalwing" style="--bg2:#89d1dc"><span class="no">#007&ndash;009</span><div class="pic sc va"><img src="../img/scenes/fluttox_1_s.webp" alt="Fluttox" loading="lazy"></div><div class="pic vc"><img src="../img/fluttox_1.png" alt="Fluttox" loading="lazy"></div><h3>Fluttox</h3><p class="cat">Crystal Fledgling - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span><span class="tag" style="--c:#F472B6"><img src="../img/type_psychic.png" alt="">Psychic</span></div></a><a class="card" href="../kimuro/chirplet.html" data-t="wind " data-r="gale_ridge" data-n="chirplet goldwing solstryx" style="--bg2:#89d1dc"><span class="no">#019&ndash;021</span><div class="pic sc va"><img src="../img/scenes/chirplet_1_s.webp" alt="Chirplet" loading="lazy"></div><div class="pic vc"><img src="../img/p/aurelion_1.webp" alt="Chirplet" loading="lazy"></div><h3>Chirplet</h3><p class="cat">Golden Song Nestling - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a><a class="card" href="../kimuro/flambat.html" data-t="fire wind" data-r="gale_ridge" data-n="flambat pyrewing pyrebat" style="--bg2:#f27259"><span class="no">#114&ndash;116</span><div class="pic sc va"><img src="../img/scenes/flambat_1_s.webp" alt="Flambat" loading="lazy"></div><div class="pic vc"><img src="../img/p/emblyn_1.webp" alt="Flambat" loading="lazy"></div><h3>Flambat</h3><p class="cat">Storm Bat Pup - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#F05A3C"><img src="../img/type_fire.png" alt="">Fire</span><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a><a class="card" href="../kimuro/sproutlet.html" data-t="grass wind" data-r="gale_ridge" data-n="sproutlet leafawk plumagale verdantyx" style="--bg2:#7cbf62"><span class="no">#396&ndash;399</span><div class="pic sc va"><img src="../img/scenes/sproutlet_1_s.webp" alt="Sproutlet" loading="lazy"></div><div class="pic vc"><img src="../img/p/verdawk_1.webp" alt="Sproutlet" loading="lazy"></div><h3>Sproutlet</h3><p class="cat">Shell Chick - Gale Ridge</p><div class="tp"><span class="tag" style="--c:#65B447"><img src="../img/type_grass.png" alt="">Grass</span><span class="tag" style="--c:#75C9D6"><img src="../img/type_wind.png" alt="">Wind</span></div></a></div></section>
 <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"><a class="btn alt" href="lux.html">&larr; Lux</a><a class="btn" href="../spirits.html">All the Spirits</a><a class="btn alt" href="scribble.html">Scribble &rarr;</a></div></div></div></main>
-<script src="../spirits.js" defer></script><footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer><script>(function(){
+<script src="../spirits.js" defer></script><footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){
 if(window.KMM){window.KMM.page();return}
+var RAF=window.KPAGE?KPAGE.raw.raf:requestAnimationFrame.bind(window);
 var a=new Audio(),V=.35,on=false,b=null,fadeT=0,pos={};a.loop=true;a.volume=V;
 try{on=localStorage.getItem('km_music')==='1'}catch(e){}
 function set(v){on=v;try{localStorage.setItem('km_music',v?'1':'0')}catch(e){}show()}
 function show(){if(!b)return;var p=on&&!a.paused;b.classList.toggle('on',p);b.setAttribute('aria-pressed',p);b.innerHTML=p?'&#127925; Music on':'&#127925; Music'}
 function abs(u){return new URL(u,location.href).href}
-function fade(to,ms,cb){var me=++fadeT,from=a.volume,t0=performance.now();(function st(t){if(me!==fadeT)return;var k=Math.max(0,Math.min(1,(t-t0)/ms));a.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)requestAnimationFrame(st);else if(cb)cb()})(t0)}
+function fade(to,ms,cb){var me=++fadeT,from=a.volume,t0=performance.now();(function st(t){if(me!==fadeT)return;var k=Math.max(0,Math.min(1,(t-t0)/ms));a.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)RAF(st);else if(cb)cb()})(t0)}
 function start(){a.play().then(function(){show();fade(V,700)}).catch(function(){show()})}
 function play(src){src=abs(src);if(a.dataset.s===src){if(a.paused){a.volume=0;start()}else{fade(V,300)}return}
  var go=function(){if(a.dataset.s)pos[a.dataset.s]=a.currentTime;a.dataset.s=src;a.src=src;a.volume=0;var t=pos[src]||0;if(t){a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);try{a.currentTime=t}catch(e){}})}start()};if(!a.paused&&a.dataset.s)fade(0,500,go);else go()}
@@ -93,18 +115,23 @@ function page(){b=document.querySelector('.mus');if(!b)return;
 document.addEventListener('kimuro-cry',function(e){var c=e.detail;fade(.08,150);function back(){fade(V,600)}c.addEventListener('ended',back);c.addEventListener('error',back)});
 window.KMM={page:page,audio:a};page();
 /* soft page change: the page content is swapped without reloading, so the music never stops */
-var busy=false;
-function swap(url,push){if(busy)return;busy=true;
- fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||'html'))throw 0;return r.text()}).then(function(h){
+var busy=false,PF={};
+function get(url){url=url.split('#')[0];if(!PF[url])PF[url]=fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||'html'))throw 0;return r.text()}).catch(function(e){delete PF[url];throw e});return PF[url]}
+function near(e){var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target)return;var u=new URL(l.getAttribute('href'),location.href);if(u.origin===location.origin&&/(\.html|\/)$/.test(u.pathname)&&u.pathname!==location.pathname)get(u.href).catch(function(){})}
+document.addEventListener('pointerover',near,{passive:true});document.addEventListener('touchstart',near,{passive:true});document.addEventListener('focusin',near);
+function swap(url,push){if(busy)return;busy=true;document.documentElement.style.cursor='progress';
+ get(url).then(function(h){
   var d=new DOMParser().parseFromString(h,'text/html');if(!d.body||!d.querySelector('.mus'))throw 0;
   if(push)history.pushState({km:1},'',url);
   document.title=d.title;var mh=d.querySelector('meta[name=description]'),m0=document.querySelector('meta[name=description]');if(mh&&m0)m0.setAttribute('content',mh.getAttribute('content'));
   d.querySelectorAll('link[rel=stylesheet]').forEach(function(l){var h2=abs(l.getAttribute('href'));if(![].some.call(document.querySelectorAll('link[rel=stylesheet]'),function(x){return x.href===h2})){var n=document.createElement('link');n.rel='stylesheet';n.href=h2;document.head.appendChild(n)}});
+  if(window.KPAGE)KPAGE.next();
+  [].slice.call(document.head.querySelectorAll('style')).forEach(function(x){x.remove()});[].slice.call(d.head.querySelectorAll('style')).forEach(function(x){document.head.appendChild(x.cloneNode(true))});
   var B=document.body;[].slice.call(B.attributes).forEach(function(x){B.removeAttribute(x.name)});[].slice.call(d.body.attributes).forEach(function(x){B.setAttribute(x.name,x.value)});
   B.innerHTML=d.body.innerHTML;
-  B.querySelectorAll('script').forEach(function(sc){var n=document.createElement('script');if(sc.getAttribute('src')){n.src=abs(sc.getAttribute('src'));n.async=false}else n.text=sc.text;sc.replaceWith(n)});
-  var hs=new URL(url).hash,el=hs&&document.getElementById(decodeURIComponent(hs.slice(1)));if(el)el.scrollIntoView();else window.scrollTo(0,0);busy=false
- }).catch(function(){busy=false;location.href=url})}
+  B.querySelectorAll('script').forEach(function(sc){var ty=sc.getAttribute('type');if(ty&&!/javascript|module/.test(ty))return;var n=document.createElement('script');if(sc.getAttribute('src')){n.src=abs(sc.getAttribute('src'));n.async=false}else n.text=sc.text;sc.replaceWith(n)});
+  var hs=new URL(url).hash,el=hs&&document.getElementById(decodeURIComponent(hs.slice(1)));if(el)el.scrollIntoView();else window.scrollTo(0,0);busy=false;document.documentElement.style.cursor=''
+ }).catch(function(){busy=false;document.documentElement.style.cursor='';location.href=url})}
 document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target||l.hasAttribute('download'))return;
  var u=new URL(l.getAttribute('href'),location.href);if(u.origin!==location.origin||!/(\.html|\/)$/.test(u.pathname))return;
@@ -112,7 +139,7 @@ document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e
  e.preventDefault();swap(u.href,true)});
 history.scrollRestoration='manual';
 window.addEventListener('popstate',function(){swap(location.href,false)});
-})();</script><script>(function(){
+});</script><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){(function(){
 /* Living backgrounds (owner 2.12.2026): the place moves, the creature never does. Masks + settings: img/alive/ (scenes_art/alive_masks.py). */
 if(window.KAL){window.KAL.scan();return;}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){window.KAL={scan:function(){}};return;}
@@ -192,7 +219,7 @@ function stop(st){st.on=false;st.dead=true;if(st.mo)st.mo.disconnect();var e=st.
  [st.cv,st.pc].forEach(function(c){if(c.parentNode)c.parentNode.removeChild(c)});st.img.__kal=0;live=live.filter(function(x){return x!==st});}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)start(e.target);else live.filter(function(s){return s.img===e.target}).forEach(stop);})},{rootMargin:'100px'});
 var t0=performance.now();
-function frame(){requestAnimationFrame(frame);if(document.hidden)return;var t=(performance.now()-t0)/1000;
+function frame(){(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);if(document.hidden)return;var t=(performance.now()-t0)/1000;
  live.slice().forEach(function(st){if(!st.img.isConnected){stop(st);return}if(!st.on)return;var img=st.img,dpr=Math.min(devicePixelRatio||1,1.5),w=img.offsetWidth,h=img.offsetHeight;if(!w||!h)return;
   var W=Math.round(w*dpr),H=Math.round(h*dpr),cv=st.cv,pc=st.pc,gl=st.gl;
   if(cv.width!=W||cv.height!=H){cv.width=pc.width=W;cv.height=pc.height=H;[cv,pc].forEach(function(c){c.style.left=img.offsetLeft+'px';c.style.top=img.offsetTop+'px';c.style.width=w+'px';c.style.height=h+'px'});gl.viewport(0,0,W,H);st.ps=[];}
@@ -200,8 +227,8 @@ function frame(){requestAnimationFrame(frame);if(document.hidden)return;var t=(p
   gl.uniform4f(st.U('C'),ox,oy,sx,sy);gl.uniform1f(st.U('t'),t);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   if(!st.ps.length){var n=Math.round((NUM[st.k]||40)*Math.min(1.6,Math.max(.5,w*h/(460*690))));for(var i=0;i<n;i++)st.ps.push(spawn(st.k,W,H,true));}
   drawP(st.pc.getContext('2d'),st.ps,st.k,W,H,t,W/460);});}
-requestAnimationFrame(frame);
+(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);
 function scan(){document.querySelectorAll('#sci, .land img').forEach(function(i){if(!i.__kio){i.__kio=1;io.observe(i)}});}
 window.KAL={scan:scan};scan();
 })();
-</script></body></html>
+})</script></body></html>

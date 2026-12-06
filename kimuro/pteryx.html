@@ -1,0 +1,175 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pteryx - Kimuro #808 | Kimuro Tales</title><meta name="description" content="Pteryx is a Dragon/Dark Kimuro from the Lava Crater. Crater Bat Pup. See its three evolutions, habitat, favorite foods and cry.">
+<meta property="og:title" content="Pteryx - Kimuro #808 | Kimuro Tales"><meta property="og:description" content="Pteryx is a Dragon/Dark Kimuro from the Lava Crater. Crater Bat Pup. See its three evolutions, habitat, favorite foods and cry."><meta property="og:image" content="../img/scenes/pteryx_1.webp"><meta property="og:type" content="website">
+<link rel="icon" href="../img/favicon.png"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"><script>/* Page guard (5.12.2026): the site swaps pages without reloading (so the music never stops).
+   Every loop, timer, listener and observer a page starts is tagged with the page it belongs to,
+   and KPAGE.next() stops all of them when the visitor leaves that page. Scripts that must live on
+   (music, living backgrounds) run inside KPAGE.keep(). */
+(function(){if(window.KPAGE)return;
+var W=window,D=document,gen=0,perm=0,RAF=W.requestAnimationFrame.bind(W),CAF=W.cancelAnimationFrame.bind(W),
+ST=W.setTimeout.bind(W),SI=W.setInterval.bind(W),CT=W.clearTimeout.bind(W),CI=W.clearInterval.bind(W),
+timers=[],intervals=[],listeners=[],observers=[];
+function g(){return perm?-1:gen}
+W.requestAnimationFrame=function(cb){var my=g();return RAF(function(t){if(my===-1||my===gen)cb(t)})};
+W.setTimeout=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=ST(function(){if(my===-1||my===gen)typeof cb==='function'?cb.apply(W,a):0},ms);if(my!==-1)timers.push(id);return id};
+W.setInterval=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=SI(function(){typeof cb==='function'&&cb.apply(W,a)},ms);if(my!==-1)intervals.push(id);return id};
+[W,D].forEach(function(o){var add=o.addEventListener.bind(o);o.addEventListener=function(t,f,opt){if(g()!==-1)listeners.push([o,t,f,opt]);return add(t,f,opt)}});
+['ResizeObserver','IntersectionObserver','MutationObserver'].forEach(function(n){var C=W[n];if(!C)return;W[n]=function(cb,o){var ob=new C(cb,o);if(g()!==-1)observers.push(ob);return ob};W[n].prototype=C.prototype});
+W.KPAGE={raw:{raf:RAF,caf:CAF,setTimeout:ST},
+ keep:function(f){perm++;try{f()}finally{perm--}},
+ next:function(){gen++;timers.splice(0).forEach(CT);intervals.splice(0).forEach(CI);
+  listeners.splice(0).forEach(function(l){try{l[0].removeEventListener(l[1],l[2],l[3])}catch(e){}});
+  observers.splice(0).forEach(function(o){try{o.disconnect()}catch(e){}});
+  D.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})}};
+})();
+</script></head><body><header class="top"><div class="wrap"><a href="../index.html"><img class="logo" src="../img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="../index.html">Home</a><a href="../kimurodex.html" class=on>Kimurodex</a><a href="../lands.html">Lands</a><a href="../types.html">Types</a><a href="../guardians.html">Guardians</a><a href="../spirits.html">Spirits</a><a href="../games.html">Games</a></nav></div></header><button class="mus" type="button" data-m="../audio/music/lava_crater.mp3" aria-pressed="false">&#127925; Music</button><div class="wrap" style="--bg2:#8f57ef">
+<div class="schero"><img class="bg" id="scb" src="../img/scenes/pteryx_1.webp" alt=""><div class="sp"><img id="sci" src="../img/scenes/pteryx_1.webp" alt="Pteryx"></div><div class="si"><div class="cat" id="kno">Kimuro #808</div><h1 id="scn">Pteryx</h1><div class="cat" id="scc">Crater Bat Pup</div><div class="tp" style="margin-bottom:16px"><span class="tag" style="--c:#7c3aed"><img src="../img/type_dragon.png" alt="">Dragon</span><span class="tag" style="--c:#475569"><img src="../img/type_dark.png" alt="">Dark</span></div><button id="sccry" class="btn" onclick="cry(1)">🔊 Hear its cry</button><div class="ths"><button type="button" class="th" data-s="1" aria-pressed="true" aria-label="Show the art of Pteryx" onclick="show(1)"><img src="../img/scenes/pteryx_1_s.webp" alt=""><span>Pteryx</span></button><button type="button" class="th" data-s="2" aria-pressed="false" aria-label="Show the art of Pterygon" onclick="show(2)"><img src="../img/scenes/pteryx_2_s.webp" alt=""><span>Pterygon</span></button><button type="button" class="th" data-s="3" aria-pressed="false" aria-label="Show the art of Drakopteryx" onclick="show(3)"><img src="../img/scenes/pteryx_3_s.webp" alt=""><span>Drakopteryx</span></button></div></div></div>
+<section class="block"><h2>Evolution line</h2><p style="margin-top:0;color:var(--muted)">See how the character changes. Tap a stage to see its art, story and stats.</p><div class="evo"><div class="st sel" data-s="1"><button class="pick" onclick="show(1)"><span class="lvl">#808 &middot; STAGE 1</span><div class="pic"><img src="../img/p/pteryx_1.webp" alt="Pteryx" loading="lazy"></div>
+<b>Pteryx</b><small>Crater Bat Pup</small><span class="size"><span><i>Height</i>35 cm</span><span><i>Weight</i>3.5 kg</span></span></button></div><div class="st" data-s="2"><button class="pick" onclick="show(2)"><span class="lvl">#809 &middot; STAGE 2</span><div class="pic"><img src="../img/p/pteryx_2.webp" alt="Pterygon" loading="lazy"></div>
+<b>Pterygon</b><small>Lava Crater Wyvern</small><span class="size"><span><i>Height</i>1.3 m</span><span><i>Weight</i>55 kg</span></span></button></div><div class="st" data-s="3"><button class="pick" onclick="show(3)"><span class="lvl">#810 &middot; STAGE 3</span><div class="pic"><img src="../img/p/pteryx_3.webp" alt="Drakopteryx" loading="lazy"></div>
+<b>Drakopteryx</b><small>Lava Crater Dragon Lord</small><span class="size"><span><i>Height</i>3 m</span><span><i>Weight</i>340 kg</span></span></button></div></div>
+<div style="margin-top:16px"><div class="bio" id="bio1" style=""><h2>About Pteryx</h2><p>Pteryx is a small tan-gold bat creature with a round compact body, wide leathery wings folded against its sides, and enormous round eyes that catch every flicker of lava-light. Two small pointed ears sit at the top of its round head, and its toothy little grin is both unsettling and charming. It lives in the lava crater&#x27;s high cliff-niches, hanging upside-down in groups and chattering. When startled, it launches into the air with a surprised squeak and circles back immediately to reinvestigate the source of the fright. Lava crater climbers say Pteryx will follow a warm lantern for hours, mistaking it for a particularly interesting volcanic vent.</p><p class="q">Field note: Pteryx always lands back on the same exact rock niche it launched from, within two centimeters, no matter how far it flew.</p><button class="btn alt" onclick="cry(1)">🔊 Hear Pteryx cry</button></div><div class="bio" id="bio2" style="display:none"><h2>About Pterygon</h2><p>Pterygon has grown into a lean, two-legged wyvern with long membranous wings, a long neck, and a narrow flat-skulled head full of sharp teeth. Its gold-tan scales have a subtle metallic sheen, and its hind legs are strong enough to launch it vertically from a standing start. It glides the lava crater&#x27;s thermal columns for hours without landing, banking on outstretched wings with confident elegance. Its dark eyes see equally well in full sun and crater-dark. Pterygon is possessive of its thermal columns and will chase any other flying creature out of its territory with sharp snapping dives, pulling away at the last possible moment every time.</p><p class="q">Field note: Pterygon memorizes the shape of every thermal column in its territory and adjusts its glide by a single degree whenever one changes.</p><button class="btn alt" onclick="cry(2)">🔊 Hear Pterygon cry</button></div><div class="bio" id="bio3" style="display:none"><h2>About Drakopteryx</h2><p>Drakopteryx is a full dragon of the lava crater - broad-shouldered, four-limbed with massive leathery wings, and a head crowned with swept-back crests and fang-flanked jaws. Its gold-brass scales are heavy and layered, and the darker patches on its flanks and wing-membranes absorb volcanic heat and radiate it back as shimmering waves. When it beats its wings on takeoff, loose rock pellets are thrown hundreds of meters. The lava crater&#x27;s oldest record describes Drakopteryx as the dragon that sealed Abalont&#x27;s first passage through the crater by breathing a column of superheated air into the vent and collapsing it. The vent is still sealed. The record notes it never needed to do it again.</p><p class="q">Field note: Drakopteryx has sealed every unstable volcanic vent in its crater territory with a single breath - geological surveys confirm none have reopened.</p><button class="btn alt" onclick="cry(3)">🔊 Hear Drakopteryx cry</button></div></div></section>
+<div class="two"><section class="block"><h2>Habitat</h2><div class="land" style="margin-bottom:14px"><img src="../img/lands/lava_crater.webp" alt="Lava Crater" loading="lazy"></div><p><b>Lava Crater.</b> Magma rivers carve new paths each day. Only the bravest dare to cross.</p><p>Pteryx and its family are found in the Lava Crater. <a href="../lands.html#lava_crater">See everyone who lives there</a>.</p><p class="gl">Legendary Guardian: <a href="../guardians/hunter.html">Hunter</a></p></section><section class="block"><h2>Habits &amp; stats</h2><p><b>Personality:</b> Fearless<br><b>Signature move:</b> Craterwing Rend<br><b>Daily habit:</b> It hangs above warm lava vents and counts each rising spark.</p><div class="stx" id="st1" style=""><h2 style="font-size:22px;margin:18px 0 0">Pteryx stats</h2><div class="sbs"><div class="sb"><span class="sl">HP</span><b>31</b><span class="tr"><i style="width:31%;background:#e5484d"></i></span></div><div class="sb"><span class="sl">Attack</span><b>36</b><span class="tr"><i style="width:36%;background:#f2792b"></i></span></div><div class="sb"><span class="sl">Defense</span><b>27</b><span class="tr"><i style="width:27%;background:#3b82d6"></i></span></div><div class="sb"><span class="sl">Magic</span><b>27</b><span class="tr"><i style="width:27%;background:#a04be0"></i></span></div><div class="sb"><span class="sl">Speed</span><b>45</b><span class="tr"><i style="width:45%;background:#e0a800"></i></span></div><div class="sb"><span class="sl">Focus</span><b>29</b><span class="tr"><i style="width:29%;background:#12a594"></i></span></div><div class="sb tot"><span class="sl">Total</span><b>195</b><span></span></div></div></div><div class="stx" id="st2" style="display:none"><h2 style="font-size:22px;margin:18px 0 0">Pterygon stats</h2><div class="sbs"><div class="sb"><span class="sl">HP</span><b>47</b><span class="tr"><i style="width:47%;background:#e5484d"></i></span></div><div class="sb"><span class="sl">Attack</span><b>57</b><span class="tr"><i style="width:57%;background:#f2792b"></i></span></div><div class="sb"><span class="sl">Defense</span><b>42</b><span class="tr"><i style="width:42%;background:#3b82d6"></i></span></div><div class="sb"><span class="sl">Magic</span><b>41</b><span class="tr"><i style="width:41%;background:#a04be0"></i></span></div><div class="sb"><span class="sl">Speed</span><b>68</b><span class="tr"><i style="width:68%;background:#e0a800"></i></span></div><div class="sb"><span class="sl">Focus</span><b>30</b><span class="tr"><i style="width:30%;background:#12a594"></i></span></div><div class="sb tot"><span class="sl">Total</span><b>285</b><span></span></div></div></div><div class="stx" id="st3" style="display:none"><h2 style="font-size:22px;margin:18px 0 0">Drakopteryx stats</h2><div class="sbs"><div class="sb"><span class="sl">HP</span><b>73</b><span class="tr"><i style="width:73%;background:#e5484d"></i></span></div><div class="sb"><span class="sl">Attack</span><b>91</b><span class="tr"><i style="width:91%;background:#f2792b"></i></span></div><div class="sb"><span class="sl">Defense</span><b>64</b><span class="tr"><i style="width:64%;background:#3b82d6"></i></span></div><div class="sb"><span class="sl">Magic</span><b>60</b><span class="tr"><i style="width:60%;background:#a04be0"></i></span></div><div class="sb"><span class="sl">Speed</span><b>86</b><span class="tr"><i style="width:86%;background:#e0a800"></i></span></div><div class="sb"><span class="sl">Focus</span><b>31</b><span class="tr"><i style="width:31%;background:#12a594"></i></span></div><div class="sb tot"><span class="sl">Total</span><b>405</b><span></span></div></div></div></section></div>
+<section class="block"><h2>Favorite snacks</h2><p style="margin-top:0">Pteryx loves:</p><div class="foodbox"><div class="food"><em>🍈</em><span>Dragon Fruit<br><small style="font-weight:400;color:var(--muted)">Dragon snack</small></span></div><div class="food"><em>🍇</em><span>Night Berry<br><small style="font-weight:400;color:var(--muted)">Dark snack</small></span></div></div>
+<p style="color:var(--muted);margin-bottom:0">Food never makes a bond. A Kimuro joins you only by its own choice, after you prove yourself in a trial. But it never forgets who shared its favorite snack.</p></section>
+<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"><a class="btn alt" href="psibab.html">&larr; Psibab</a> <a class="btn alt" href="puppoxling.html">Puppoxling &rarr;</a></div><div class="cta"><h2>Print a Kimuro adventure</h2><p>Print the Kimuro adventure packs: mazes, cards, a board game and Bond Mark medals.</p><a class="btn" href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">See the printable packs</a></div></div><script>var N="pteryx";
+function show(s){document.querySelectorAll('.bio').forEach(b=>b.style.display='none');document.getElementById('bio'+s).style.display='';document.querySelectorAll('.stx').forEach(b=>b.style.display='none');document.getElementById('st'+s).style.display='';document.querySelectorAll('.evo .st').forEach(x=>x.classList.toggle('sel',x.dataset.s==s));const k=document.getElementById('kno'),q=document.querySelector('.evo .st[data-s="'+s+'"] .lvl');if(k&&q)k.textContent='Kimuro '+q.textContent.split(' ')[0]}
+function showpath(j,i){document.querySelectorAll('.bio').forEach(b=>b.style.display='none');document.getElementById('biop'+j).style.display='';document.querySelectorAll('.stx').forEach(b=>b.style.display='none');document.querySelectorAll('.evo .st').forEach(x=>x.classList.toggle('sel',x.dataset.s=='p'+j));const k=document.getElementById('kno'),q=document.querySelector('.evo .st[data-s="p'+j+'"] .lvl');if(k&&q)k.textContent='Kimuro '+q.textContent;if(i>=0&&typeof showp==='function')showp(i)}
+var SC=[["scenes/pteryx_1.webp", "Pteryx", "Crater Bat Pup"], ["scenes/pteryx_2.webp", "Pterygon", "Lava Crater Wyvern"], ["scenes/pteryx_3.webp", "Drakopteryx", "Lava Crater Dragon Lord"]];var show0=show;show=function(s){show0(s);const x=SC[s-1],i=document.getElementById('sci');i.src='../img/'+x[0];i.alt=x[1];document.getElementById('scb').src='../img/'+x[0];document.getElementById('scn').textContent=x[1];document.getElementById('scc').textContent=x[2];const b=document.getElementById('sccry');if(b)b.onclick=()=>cry(s);document.querySelectorAll('.th').forEach(x=>x.setAttribute('aria-pressed',x.dataset.s==s))};
+function cry(s){const a=new Audio('../audio/'+N+'_'+s+'.mp3');document.dispatchEvent(new CustomEvent('kimuro-cry',{detail:a}));a.play().catch(()=>{})}</script><footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){
+if(window.KMM){window.KMM.page();return}
+var RAF=window.KPAGE?KPAGE.raw.raf:requestAnimationFrame.bind(window);
+var a=new Audio(),V=.35,on=false,b=null,fadeT=0,pos={};a.loop=true;a.volume=V;
+try{on=localStorage.getItem('km_music')==='1'}catch(e){}
+function set(v){on=v;try{localStorage.setItem('km_music',v?'1':'0')}catch(e){}show()}
+function show(){if(!b)return;var p=on&&!a.paused;b.classList.toggle('on',p);b.setAttribute('aria-pressed',p);b.innerHTML=p?'&#127925; Music on':'&#127925; Music'}
+function abs(u){return new URL(u,location.href).href}
+function fade(to,ms,cb){var me=++fadeT,from=a.volume,t0=performance.now();(function st(t){if(me!==fadeT)return;var k=Math.max(0,Math.min(1,(t-t0)/ms));a.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)RAF(st);else if(cb)cb()})(t0)}
+function start(){a.play().then(function(){show();fade(V,700)}).catch(function(){show()})}
+function play(src){src=abs(src);if(a.dataset.s===src){if(a.paused){a.volume=0;start()}else{fade(V,300)}return}
+ var go=function(){if(a.dataset.s)pos[a.dataset.s]=a.currentTime;a.dataset.s=src;a.src=src;a.volume=0;var t=pos[src]||0;if(t){a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);try{a.currentTime=t}catch(e){}})}start()};if(!a.paused&&a.dataset.s)fade(0,500,go);else go()}
+function page(){b=document.querySelector('.mus');if(!b)return;
+ b.onclick=function(){if(on&&!a.paused){fade(0,300,function(){a.pause();show()});set(false)}else{set(true);play(b.dataset.m)}};
+ document.querySelectorAll('[data-land-music]').forEach(function(x){x.onclick=function(){b.dataset.m=x.getAttribute('data-land-music');set(true);play(b.dataset.m)}});
+ if(on)play(b.dataset.m);show()}
+document.addEventListener('kimuro-cry',function(e){var c=e.detail;fade(.08,150);function back(){fade(V,600)}c.addEventListener('ended',back);c.addEventListener('error',back)});
+window.KMM={page:page,audio:a};page();
+/* soft page change: the page content is swapped without reloading, so the music never stops */
+var busy=false,PF={};
+function get(url){url=url.split('#')[0];if(!PF[url])PF[url]=fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||'html'))throw 0;return r.text()}).catch(function(e){delete PF[url];throw e});return PF[url]}
+function near(e){var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target)return;var u=new URL(l.getAttribute('href'),location.href);if(u.origin===location.origin&&/(\.html|\/)$/.test(u.pathname)&&u.pathname!==location.pathname)get(u.href).catch(function(){})}
+document.addEventListener('pointerover',near,{passive:true});document.addEventListener('touchstart',near,{passive:true});document.addEventListener('focusin',near);
+function swap(url,push){if(busy)return;busy=true;document.documentElement.style.cursor='progress';
+ get(url).then(function(h){
+  var d=new DOMParser().parseFromString(h,'text/html');if(!d.body||!d.querySelector('.mus'))throw 0;
+  if(push)history.pushState({km:1},'',url);
+  document.title=d.title;var mh=d.querySelector('meta[name=description]'),m0=document.querySelector('meta[name=description]');if(mh&&m0)m0.setAttribute('content',mh.getAttribute('content'));
+  d.querySelectorAll('link[rel=stylesheet]').forEach(function(l){var h2=abs(l.getAttribute('href'));if(![].some.call(document.querySelectorAll('link[rel=stylesheet]'),function(x){return x.href===h2})){var n=document.createElement('link');n.rel='stylesheet';n.href=h2;document.head.appendChild(n)}});
+  if(window.KPAGE)KPAGE.next();
+  [].slice.call(document.head.querySelectorAll('style')).forEach(function(x){x.remove()});[].slice.call(d.head.querySelectorAll('style')).forEach(function(x){document.head.appendChild(x.cloneNode(true))});
+  var B=document.body;[].slice.call(B.attributes).forEach(function(x){B.removeAttribute(x.name)});[].slice.call(d.body.attributes).forEach(function(x){B.setAttribute(x.name,x.value)});
+  B.innerHTML=d.body.innerHTML;
+  B.querySelectorAll('script').forEach(function(sc){var ty=sc.getAttribute('type');if(ty&&!/javascript|module/.test(ty))return;var n=document.createElement('script');if(sc.getAttribute('src')){n.src=abs(sc.getAttribute('src'));n.async=false}else n.text=sc.text;sc.replaceWith(n)});
+  var hs=new URL(url).hash,el=hs&&document.getElementById(decodeURIComponent(hs.slice(1)));if(el)el.scrollIntoView();else window.scrollTo(0,0);busy=false;document.documentElement.style.cursor=''
+ }).catch(function(){busy=false;document.documentElement.style.cursor='';location.href=url})}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target||l.hasAttribute('download'))return;
+ var u=new URL(l.getAttribute('href'),location.href);if(u.origin!==location.origin||!/(\.html|\/)$/.test(u.pathname))return;
+ if(u.pathname===location.pathname&&u.search===location.search){if(u.hash)return}
+ e.preventDefault();swap(u.href,true)});
+history.scrollRestoration='manual';
+window.addEventListener('popstate',function(){swap(location.href,false)});
+});</script><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){(function(){
+/* Living backgrounds (owner 2.12.2026): the place moves, the creature never does. Masks + settings: img/alive/ (scenes_art/alive_masks.py). */
+if(window.KAL){window.KAL.scan();return;}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){window.KAL={scan:function(){}};return;}
+var VS='attribute vec2 p;varying vec2 uv;uniform vec4 C;void main(){vec2 q=vec2(p.x*.5+.5,.5-p.y*.5);uv=C.xy+q*C.zw;gl_Position=vec4(p,0,1);}';
+var FS='precision highp float;varying vec2 uv;uniform sampler2D I,M;uniform float t;uniform vec4 U,G,F;'+
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}'+
+'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}'+
+'float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=.5;}return s;}'+
+'void main(){vec4 m=texture2D(M,uv);float mv=1.-m.a;vec2 d=vec2(0);'+
+'d+=m.r*vec2(fb(uv*6.+vec2(t*.3,0.))-.5+.35*sin(uv.y*18.+t*1.1)*G.w,fb(uv*6.+vec2(9.,t*.25))-.5)*.008;'+
+'d+=m.g*vec2(fb(uv*vec2(3.,5.)+t*U.xy)-.5,fb(uv*vec2(3.,5.)+vec2(5.,3.)+t*U.xy)-.5)*.022;'+
+'d.x+=m.b*F.x*sin(uv.y*160.-t*7.)*.0012;'+
+'vec4 c=texture2D(I,uv+d*mv);float pu=.5+.5*sin(t*1.7+fb(uv*5.+t*.2)*7.);'+
+'if(U.z>.5)c.rgb+=m.b*mv*pu*G.rgb*1.1;'+
+'c.rgb+=m.b*mv*pow(n(uv*90.+t*1.3),8.)*1.2*step(.9,G.r*G.g*G.b+.1);'+
+'if(F.y>0.){float r=pow(max(0.,sin((uv.x-uv.y*.45)*14.+t*.25+fb(uv*1.5)*2.)),8.)*(1.-uv.y*.7);c.rgb+=r*.08*F.y*vec3(1.,.95,.75);}'+
+'if(F.z>0.){float ca=pow(abs(sin(fb(uv*9.+vec2(t*.2,t*.15))*9.)),12.);c.rgb+=F.z*mv*ca*vec3(.3,.4,.3)*(1.-uv.y*.6);}'+
+'if(F.w>0.){float fl=pow(max(0.,sin(t*.7)*sin(t*2.3+1.)),24.);c.rgb+=F.w*fl*.35*(1.2-uv.y);}'+
+'gl_FragColor=vec4(c.rgb,1.);}';
+var MAN=null,manP=null,live=[],MAX=4;
+function man(root){if(!manP)manP=fetch(root+'img/alive/alive.json').then(function(r){return r.json()}).then(function(j){MAN=j;return j}).catch(function(){MAN={};return MAN});return manP;}
+function info(img){var s=img.src||img.currentSrc,m=s.match(/^(.*\/)img\/(scenes|lands)\/([^\/?#]+)\.webp/);if(!m||/_s$/.test(m[3]))return null;
+ var name=m[2]=='lands'?'land_'+m[3]:m[3];return{root:m[1],name:name,mask:m[1]+'img/alive/'+name+'.png',src:s,cover:m[2]=='scenes'};}
+function R(a,b){return a+Math.random()*(b-a)}
+function spawn(k,W,H,init){var p={x:R(0,W),y:init?R(0,H):0,f:R(0,6),r:R(.8,2.6),a:R(0,6)};
+ if(k=='embers'||k=='sparks'){p.y=init?p.y:H+8;p.vx=R(-.2,.2);p.vy=R(-1.4,-.4);}
+ else if(k=='ash'){p.y=init?p.y:H+8;p.vx=R(-.3,.3);p.vy=R(-.6,-.2);p.r=R(.8,2);}
+ else if(k=='snow'){p.x=init?p.x:R(-W*.3,W);p.y=init?p.y:-8;p.vx=R(1.2,3);p.vy=R(.8,2.4);p.r=R(.6,3);}
+ else if(k=='rain'){p.x=init?p.x:R(-W*.2,W);p.y=init?p.y:-20;p.vx=R(1.5,2.5);p.vy=R(9,14);p.r=R(6,14);}
+ else if(k=='bubbles'){p.y=init?p.y:H+8;p.vx=0;p.vy=R(-1.1,-.35);p.r=R(1.5,5);}
+ else if(k=='sand'||k=='wind'){p.x=init?p.x:-20;p.y=R(0,H);p.vx=R(2.5,5.5);p.vy=R(-.3,.4);p.r=k=='wind'?R(20,50):R(.6,1.8);}
+ else if(k=='leaves'||k=='petals'){p.y=init?p.y:-8;p.vx=R(-.4,.6);p.vy=R(.4,1.1);p.r=R(3,6);}
+ else{p.y=init?p.y:R(H*.2,H);p.vx=R(-.25,.25);p.vy=R(-.25,.15);p.r=k=='wisps'?R(12,26):R(1.2,2.6);}
+ return p;}
+var NUM={embers:70,ash:40,sparks:45,snow:160,rain:120,bubbles:45,sand:120,wind:14,leaves:22,petals:26,fireflies:30,motes:45,sparkles:40,wisps:10};
+function drawP(cx,ps,k,W,H,t,dp){cx.clearRect(0,0,W,H);cx.globalCompositeOperation=(k=='snow'||k=='leaves'||k=='petals'||k=='rain'||k=='ash'||k=='sand')?'source-over':'lighter';
+ for(var i=0;i<ps.length;i++){var p=ps[i];p.f+=.05;p.x+=(p.vx+(k=='embers'||k=='bubbles'?Math.sin(p.f)*.4:0))*dp;p.y+=p.vy*dp;
+  if(k=='leaves'||k=='petals'){p.x+=Math.sin(p.f)*.8*dp;p.a+=.03;}
+  if(k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps'){p.x+=Math.sin(p.f*.7)*.4;p.y+=Math.cos(p.f*.5)*.3;}
+  var out=p.y<-30||p.y>H+30||p.x<-60||p.x>W+60;if(out){ps[i]=spawn(k,W,H,k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps');continue;}
+  var r=p.r*dp,a;cx.beginPath();
+  if(k=='embers'||k=='sparks'){a=.5+.5*Math.sin(p.f*3);cx.fillStyle='rgba(255,'+(140+a*80|0)+','+(k=='sparks'?120:40)+','+(.3+a*.6)+')';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='ash'){cx.fillStyle='rgba(60,55,55,.5)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='snow'){cx.fillStyle='rgba(255,255,255,'+(.35+p.r/6)+')';cx.arc(p.x,p.y,r*.8,0,7);cx.fill();}
+  else if(k=='rain'){cx.strokeStyle='rgba(200,215,255,.35)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*1.2*dp,p.y-r);cx.stroke();}
+  else if(k=='bubbles'){cx.strokeStyle='rgba(220,250,255,.5)';cx.lineWidth=dp;cx.arc(p.x,p.y,r,0,7);cx.stroke();}
+  else if(k=='sand'){cx.fillStyle='rgba(235,195,130,.55)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='wind'){cx.strokeStyle='rgba(255,255,255,.18)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.quadraticCurveTo(p.x-r*.5,p.y-4*dp,p.x-r,p.y);cx.stroke();}
+  else if(k=='leaves'||k=='petals'){cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=k=='leaves'?'rgba(120,170,60,.85)':'rgba(255,180,210,.85)';cx.ellipse(0,0,r,r*.45,0,0,7);cx.fill();cx.restore();}
+  else{a=Math.max(0,Math.sin(p.f*.8));var col=k=='fireflies'?'230,255,150':k=='wisps'?'200,190,255':k=='sparkles'?'230,240,255':'255,245,200';var R2=r*(k=='wisps'?1:4);
+   var g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,R2);g.addColorStop(0,'rgba('+col+','+(a*(k=='wisps'?.25:.9))+')');g.addColorStop(1,'rgba('+col+',0)');cx.fillStyle=g;cx.arc(p.x,p.y,R2,0,7);cx.fill();}
+ }cx.globalCompositeOperation='source-over';}
+function start(img){if(img.__kal||live.length>=MAX)return;var I=info(img);if(!I)return;img.__kal=1;
+ man(I.root).then(function(M){var S=M[I.name];if(!S||!img.isConnected||live.length>=MAX){img.__kal=0;return;}
+  var box=img.parentNode,cv=document.createElement('canvas'),pc=document.createElement('canvas');
+  if(getComputedStyle(box).position=='static')box.style.position='relative';
+  var cs=getComputedStyle(img);[cv,pc].forEach(function(c){c.setAttribute('aria-hidden','true');c.style.cssText='position:absolute;left:'+img.offsetLeft+'px;top:'+img.offsetTop+'px;width:'+img.offsetWidth+'px;height:'+img.offsetHeight+'px;pointer-events:none;border-radius:inherit;animation:'+cs.animation;});
+  var gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl){img.__kal=0;return;}
+  function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+  var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){img.__kal=0;return;}gl.useProgram(pr);
+  var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  var pl=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(pl);gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+  function U(n){return gl.getUniformLocation(pr,n)}gl.uniform1i(U('I'),0);gl.uniform1i(U('M'),1);
+  function tex(u,im){var t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);
+   [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.LINEAR)});
+   [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.CLAMP_TO_EDGE)});gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);}
+  function ld(s){return new Promise(function(ok,no){var i=new Image();i.crossOrigin='anonymous';i.onload=function(){ok(i)};i.onerror=no;i.src=s})}
+  var st={img:img,cv:cv,pc:pc,gl:gl,on:false,ps:[],k:S.p,iw:1,ih:1};live.push(st);
+  function setp(S){gl.uniform4f(U('U'),S.u[0],S.u[1],S.u[2],0);gl.uniform4f(U('G'),S.g[0],S.g[1],S.g[2],S.sw=='water'?1:0);gl.uniform4f(U('F'),S.f[0],S.f[1],S.f[2],S.f[3]);st.k=S.p;st.ps=[];}
+  function load(I){return Promise.all([ld(I.src),ld(I.mask)]).then(function(a){tex(0,a[0]);tex(1,a[1]);st.iw=a[0].naturalWidth;st.ih=a[0].naturalHeight;st.cover=I.cover;})}
+  setp(S);load(I).then(function(){box.insertBefore(cv,img.nextSibling);box.insertBefore(pc,cv.nextSibling);st.on=true;}).catch(function(){stop(st)});
+  st.mo=new MutationObserver(function(){var J=info(img);if(!J||!MAN[J.name]){stop(st);return;}st.on=false;cv.style.visibility=pc.style.visibility='hidden';setp(MAN[J.name]);var tk=st.tk=(st.tk||0)+1;load(J).then(function(){if(tk!==st.tk||st.dead)return;cv.style.visibility=pc.style.visibility='';st.on=true})});
+  st.mo.observe(img,{attributes:true,attributeFilter:['src']});
+  st.U=U;});}
+function stop(st){st.on=false;st.dead=true;if(st.mo)st.mo.disconnect();var e=st.gl.getExtension('WEBGL_lose_context');if(e)e.loseContext();
+ [st.cv,st.pc].forEach(function(c){if(c.parentNode)c.parentNode.removeChild(c)});st.img.__kal=0;live=live.filter(function(x){return x!==st});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)start(e.target);else live.filter(function(s){return s.img===e.target}).forEach(stop);})},{rootMargin:'100px'});
+var t0=performance.now();
+function frame(){(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);if(document.hidden)return;var t=(performance.now()-t0)/1000;
+ live.slice().forEach(function(st){if(!st.img.isConnected){stop(st);return}if(!st.on)return;var img=st.img,dpr=Math.min(devicePixelRatio||1,1.5),w=img.offsetWidth,h=img.offsetHeight;if(!w||!h)return;
+  var W=Math.round(w*dpr),H=Math.round(h*dpr),cv=st.cv,pc=st.pc,gl=st.gl;
+  if(cv.width!=W||cv.height!=H){cv.width=pc.width=W;cv.height=pc.height=H;[cv,pc].forEach(function(c){c.style.left=img.offsetLeft+'px';c.style.top=img.offsetTop+'px';c.style.width=w+'px';c.style.height=h+'px'});gl.viewport(0,0,W,H);st.ps=[];}
+  var ca=w/h,ia=st.iw/st.ih,ox=0,oy=0,sx=1,sy=1;if(st.cover){if(ca>ia){sy=ia/ca;oy=(1-sy)*.12}else{sx=ca/ia;ox=(1-sx)*.5}}
+  gl.uniform4f(st.U('C'),ox,oy,sx,sy);gl.uniform1f(st.U('t'),t);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  if(!st.ps.length){var n=Math.round((NUM[st.k]||40)*Math.min(1.6,Math.max(.5,w*h/(460*690))));for(var i=0;i<n;i++)st.ps.push(spawn(st.k,W,H,true));}
+  drawP(st.pc.getContext('2d'),st.ps,st.k,W,H,t,W/460);});}
+(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);
+function scan(){document.querySelectorAll('#sci, .land img').forEach(function(i){if(!i.__kio){i.__kio=1;io.observe(i)}});}
+window.KAL={scan:scan};scan();
+})();
+})</script></body></html>

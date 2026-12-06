@@ -123,7 +123,7 @@
       else { chime(); var c = centre(hero); air.burst(c[0], c[1], 60); hero.classList.add('wave'); speak(hero, talk, function () { hero.classList.remove('wave'); busy = false; }); }
     };
     btn.addEventListener('click', wake);
-    hero.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && hero.classList.contains('sleep')) wake(); });
+    /* owner 5.12.2026: a Spirit wakes ONLY when it is clicked or tapped, never on hover */
   }
 
   /* ---------- all the Spirits: the gates ---------- */
@@ -140,14 +140,11 @@
     function wakeG(x) {
       var el = x.el; busyG = x; unlock(); el.classList.add('talk');
       wakeUp(el, x.air, function (done) { say(el.querySelector('.bub span'), el.dataset.say, function () { el.classList.remove('talk'); done(); }); },
-        function () { setTimeout(function () { busyG = null; if (hovered && hovered.el.classList.contains('sleep')) tryG(hovered); }, 450); });
+        function () { setTimeout(function () { busyG = null; }, 450); });
     }
     function tryG(x) { if (!x.el.classList.contains('sleep') || x.el.classList.contains('stir')) return; if (busyG) { shush(x); return; } wakeG(x); }
     list.forEach(function (x) {
       var el = x.el;
-      el.addEventListener('pointerenter', function (e) { hovered = x; if (e.pointerType === 'mouse') tryG(x); });
-      el.addEventListener('pointerleave', function () { if (hovered === x) hovered = null; });
-      el.addEventListener('focus', function () { if (!touch) tryG(x); });
       el.addEventListener('click', function (e) { if (!el.classList.contains('awake')) { e.preventDefault(); tryG(x); } });
       el.addEventListener('pointermove', function (e) { if (!el.classList.contains('awake') || calm || e.pointerType !== 'mouse') return; var r = el.getBoundingClientRect(); if (Math.random() < .5) x.air.dust(e.clientX - r.left, e.clientY - r.top, 1, 3); });
     });
