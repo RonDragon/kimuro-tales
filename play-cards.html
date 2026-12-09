@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="canonical" href="https://rondragon.github.io/kimuro-tales/play-cards.html"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kimuro card games | Kimuro Tales</title><meta name="description" content="Learn two ways to play with Kimuro cards, then try a demo match in your browser.">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="play-cards.css">
+</head><body><header class="top"><div class="wrap"><a href="index.html"><img class="logo" src="img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="index.html">Home</a><a href="kimurodex.html">Kimurodex</a><a href="lands.html">Lands</a><a href="types.html">Types</a><a href="guardians.html">Guardians</a><a href="spirits.html">Spirits</a><a href="games.html" class=on>Games</a></nav></div></header>
+<div class="wrap pc">
+<div class="hero"><h1>Kimuro Card Games</h1><p>Two ways to play with Kimuro cards. Learn the rules here, then play a demo match against the computer.</p></div>
+
+<div class="two">
+<a href="#duel" style="--c:#e0662a"><b>Partner Duel</b>You and one Kimuro partner. Cards become its memories. Grow it from Stage I to Stage III and wind your rival three times.<span class="go">Rules and demo</span></a>
+<a href="#wild" style="--c:#2a7fc4"><b>Wildlands</b>Send your Kimuro into three lands. Clash, push and hold the lands to earn Renown. After five rounds, most Renown wins.<span class="go">Rules and demo</span></a>
+</div>
+
+<!-- ============================================================ PARTNER DUEL -->
+<section class="block game-rules" id="duel">
+<h2>Partner Duel</h2>
+<p class="lead">You bring one Kimuro partner. Every card in your deck can be <b>played</b> for a one-time effect, or <b>bonded</b> to your partner as a memory that stays for the whole game. Memories pay for your techniques, help your partner evolve, and keep a small power working while they stand upright.</p>
+
+<div class="cols">
+<div><h3>What you need</h3><ul>
+<li>2 players.</li>
+<li>For each player: one Kimuro partner (its Stage I, II and III cards) and its deck of 18 technique cards.</li>
+<li>3 Resolve tokens for each player (coins work).</li>
+<li>A die or beads to count strain.</li></ul></div>
+<div><h3>Goal</h3><p>Wind your rival's partner <b>three times</b>.</p><p>Each time a partner is Winded, its player loses 1 Resolve token. When your last Resolve token is gone, you lose.</p></div>
+</div>
+
+<h3>Words to know</h3>
+<dl class="words">
+<dt>Strain</dt><dd>Damage on a partner. Count it with the die.</dd>
+<dt>Endurance</dt><dd>The number on the partner card. When strain reaches it, the partner is <b>Winded</b>.</dd>
+<dt>Memory</dt><dd>A card in your bond row, under your partner.</dd>
+<dt>Upright / sideways</dt><dd>Upright memories are ready. Using a memory turns it sideways.</dd>
+<dt>Spent pile</dt><dd>Your face-up discard pile.</dd>
+</dl>
+
+<h3>Setup</h3><ol>
+<li>Put your Stage I partner in front of you. Put Stage II and III face up beside it.</li>
+<li>Shuffle your deck and draw 5 cards. Put your 3 Resolve tokens next to your partner.</li>
+<li>Pick the first player at random. On the very first turn, that player does not draw and takes only <b>1 action</b> (Sparkusk takes 2).</li></ol>
+
+<h3>Your turn</h3><ol>
+<li><b>Ready:</b> turn all your memories upright.</li>
+<li><b>Start:</b> use any "at the start of your turn" trait.</li>
+<li><b>Draw 1 card.</b> If your deck is empty, shuffle your spent pile into a new deck first.</li>
+<li><b>Take 2 actions</b>, in any order. You may stop early.</li>
+<li><b>End:</b> use any "at the end of your turn" trait. If you hold more than 7 cards, discard down to 7.</li></ol>
+
+<h3>The 4 actions</h3>
+<table class="acts-t"><tr><th>Action</th><th>What it does</th></tr>
+<tr><td><b>Strike</b><br><small>once per turn</small></td><td>Deal 1 strain to the rival partner. +1 for each upright memory that says "READY: your Strikes deal +1".</td></tr>
+<tr><td><b>Play</b> a technique</td><td>Pay its cost: turn that many upright memories sideways. Do what the PLAY text says. Put the card on your spent pile.</td></tr>
+<tr><td><b>Bond</b> a card<br><small>once per turn</small></td><td>Put a card from your hand into your bond row, upright. It works at once. Your row holds 3 memories at Stage I, 4 at Stage II and 5 at Stage III. Row full? You may first send one memory to your spent pile.</td></tr>
+<tr><td><b>Evolve</b><br><small>once per turn</small></td><td>Grow to the next stage (see below).</td></tr></table>
+
+<h3>Card types</h3>
+<div class="types">
+<figure><div data-card="ap:magmoxling:1"></div><figcaption><b>Partner card.</b> Your Kimuro. It shows Endurance, bond slots and one <b>trait</b>: a power that is always on.</figcaption></figure>
+<figure><div data-card="at:spk_shadow"></div><figcaption><b>Technique card.</b> The number in the circle is the cost. <b>PLAY</b> it once, or <b>BOND</b> it to keep its memory box.</figcaption></figure>
+<figure><div data-card="at:neu_bold"></div><figcaption><b>Trail card.</b> A technique any Kimuro can use. Same two choices: play it or bond it.</figcaption></figure>
+</div>
+
+<h3>Memory boxes: READY and REACT</h3><ul>
+<li><b>READY</b> boxes work while the memory is upright, on any turn.</li>
+<li><b>REACT</b> boxes work on the <b>rival's</b> turn. When the thing it names happens, turn the memory sideways to use it. You may use only <b>one React</b> during each rival turn.</li>
+<li>A card that says "It cannot be Reacted to" cannot be answered by any React.</li>
+<li>The big choice: a memory you spend on your own turn is sideways, so it cannot React on the rival's turn.</li></ul>
+
+<h3>How evolution works</h3>
+<div class="evo-line"><div data-card="ap:sparkusk:1"></div><span class="arr" aria-hidden="true">&#10140;</span><div data-card="ap:sparkusk:2"></div><span class="arr" aria-hidden="true">&#10140;</span><div data-card="ap:sparkusk:3"></div></div>
+<ul>
+<li>With <b>3 memories</b> you may evolve from Stage I to Stage II. With <b>4 memories</b>, from Stage II to Stage III. It costs 1 action.</li>
+<li>Put the new stage card on top. Your memories stay as they are, and <b>strain stays too</b>.</li>
+<li>You get the new trait (the old one is gone), the new Endurance and one more bond slot.</li></ul>
+
+<h3>Winded and how to win</h3><ul>
+<li>When strain is equal to or more than Endurance, the partner is <b>Winded</b>: lose 1 Resolve. Then it <b>Rallies</b>: remove all its strain and draw 2 cards. (Memories are not turned upright.)</li>
+<li>When a player loses their last Resolve, the game ends at once. The other player wins.</li>
+<li>After round 14 (each player has had 14 turns), the player with more Resolve wins. Tied? The partner with less strain compared to its Endurance wins. Still tied? It is a draw.</li></ul>
+
+<div class="quick"><h3>Quick reference: Partner Duel</h3><ol>
+<li>Ready your memories. Draw 1 (not on the very first turn).</li>
+<li>2 actions: Strike (1 per turn) · Play · Bond (1 per turn) · Evolve (1 per turn).</li>
+<li>Hand limit 7, checked at the end of your turn.</li>
+<li>Rival's turn: at most ONE React.</li>
+<li>Evolve at 3 / 4 memories: new trait. No healing.</li>
+<li>Winded: lose 1 Resolve, clear strain, draw 2.</li>
+<li>0 Resolve = you lose. After round 14: most Resolve wins.</li></ol></div>
+</section>
+
+<section class="block demo" id="duel-demo">
+<h2>Play a demo: Partner Duel</h2>
+<p class="lead">Pick your Kimuro and press New game. You play the bottom side. Glowing cards can be used. When the rival attacks, you will be asked if you want to React.</p>
+<div id="duel-game" class="game gA"><noscript>Turn on JavaScript to play the demo.</noscript></div>
+</section>
+
+<!-- ============================================================ WILDLANDS -->
+<section class="block game-rules" id="wild">
+<h2>Wildlands</h2>
+<p class="lead">Two explorers send their Kimuro into three lands. Each of you starts with one Kimuro in the middle land, so the contest begins at once. When Kimuro meet, they <b>clash</b>. At the end of each round, whoever is stronger in a land <b>holds</b> it and earns Renown. Nobody is ever knocked out.</p>
+
+<div class="cols">
+<div><h3>What you need</h3><ul>
+<li>2 players.</li>
+<li>For each player: a deck of 14 cards (stage-1 Kimuro and tactics for two families) and a <b>Bond Line</b>: the stage-2 and stage-3 cards of both families, face up beside you.</li>
+<li>The 9 land cards, shared.</li>
+<li>Something to count Energy and Renown (coins or cubes), and a coin to flip.</li></ul></div>
+<div><h3>Goal</h3><p>Earn <b>Renown</b> by holding lands and winning attacks.</p><p>At the end of a round, if you have <b>12 or more</b> Renown and more than your rival, you win. After round 5 the game ends: more Renown wins.</p></div>
+</div>
+
+<h3>Words to know</h3>
+<dl class="words">
+<dt>Ready / Spent</dt><dd>A Ready Kimuro stands upright. Using it (move, clash, ability, evolve) turns it sideways: it is Spent.</dd>
+<dt>Might</dt><dd>Stage 1 = 2, stage 2 = 3, stage 3 = 4.</dd>
+<dt>Habitat</dt><dd>A Kimuro on its home land has +1 Might.</dd>
+<dt>Trailhead</dt><dd>Your home land. It never scores for you.</dd>
+<dt>Tired</dt><dd>A Kimuro that loses while defending goes to your Den. It comes back Ready at your Trailhead next round.</dd>
+<dt>Repelled</dt><dd>A Kimuro that loses while attacking moves one land back toward your Trailhead and is Spent.</dd>
+</dl>
+
+<h3>Setup</h3><ol>
+<li>Each deck has a home land: its <b>Trailhead</b>.</li>
+<li>Make a row of three lands: <b>your Trailhead, the Heart, the rival's Trailhead</b>. The Heart is a random land from the rest. Lands side by side are next-door.</li>
+<li><b>Vanguard:</b> each player secretly picks two stage-1 Kimuro from their deck, one for the Heart and one for home. Reveal them together. Both start Ready.</li>
+<li>Shuffle the rest of your deck and draw 5 cards. Renown starts at 0.</li>
+<li>Flip a coin. The winner acts first in round 1.</li></ol>
+
+<h3>Start of each round</h3><ol>
+<li>Tired Kimuro whose rest is over come back, Ready, at your Trailhead.</li>
+<li>Take 3 Energy, plus what you saved (up to 2).</li>
+<li>Draw 1 card (not in round 1). If your deck is empty, shuffle your discard pile first.</li>
+<li>Ready all your Kimuro.</li>
+<li>The player with less Renown acts first. If tied, the player who did not go first last round.</li></ol>
+
+<h3>Taking turns: one action each, back and forth</h3>
+<table class="acts-t"><tr><th>Action</th><th>What it does</th></tr>
+<tr><td><b>Deploy</b><br><small>1 Energy</small></td><td>Put a stage-1 Kimuro from your hand at your Trailhead. It arrives Spent.</td></tr>
+<tr><td><b>Move</b></td><td>Spend a Ready Kimuro to move it to a next-door land.</td></tr>
+<tr><td><b>Clash</b></td><td>Spend a Ready Kimuro to attack an enemy on the same land.</td></tr>
+<tr><td><b>Evolve</b><br><small>2 or 3 Energy</small></td><td>2 Energy for stage 2, 3 Energy for stage 3, 1 less on its home land (at least 1). Spend the Kimuro. Not in round 1, and not on a Kimuro deployed this round.</td></tr>
+<tr><td><b>Ability</b></td><td>Spend a Kimuro to use an "Action:" printed on it.</td></tr>
+<tr><td><b>Tactic</b></td><td>Pay its Energy, do what it says, then discard it.</td></tr>
+<tr><td><b>Pass</b></td><td>You are out for the rest of the round. The other player keeps going until they pass.</td></tr></table>
+<p>Some cards say "take another action right away": you act again before the other player.</p>
+
+<h3>Clash!</h3><ol>
+<li>Spend your Ready Kimuro and point at an enemy on the same land (Ready or Spent).</li>
+<li>Both players may put <b>one card</b> from hand face down, or none. Reveal together. A tactic adds its <b>Boost</b>. A stage-1 Kimuro card adds +1.</li>
+<li>Add Might (with Habitat) and Boost. <b>Higher wins.</b></li></ol>
+<ul>
+<li><b>Attacker wins:</b> the defender is Tired. The attacker gains <b>1 Renown</b>.</li>
+<li><b>Defender wins:</b> the attacker is Repelled. Nobody gains Renown.</li>
+<li><b>Tie:</b> the defender becomes Spent. In the Dark Forest the defender wins ties.</li></ul>
+
+<h3>Card types</h3>
+<div class="types">
+<figure><div data-card="bc:sparkusk_1"></div><figcaption><b>Kimuro card.</b> Deploy it, or commit it in a clash for +1.</figcaption></figure>
+<figure><div data-card="bt:daring_dash"></div><figcaption><b>Tactic card.</b> Play it as an action for its Energy cost, or commit it in a clash for its Boost. Never both.</figcaption></figure>
+<figure><div data-card="bl:dark_forest"></div><figcaption><b>Land card.</b> Its Renown, the family it calls home, and its rule.</figcaption></figure>
+</div>
+
+<h3>How evolution works: the Bond Line</h3>
+<div class="evo-line"><div data-card="bc:sparkusk_1"></div><span class="arr" aria-hidden="true">&#10140;</span><div data-card="bc:sparkusk_2"></div><span class="arr" aria-hidden="true">&#10140;</span><div data-card="bc:sparkusk_3"></div></div>
+<ul>
+<li>Your stage-2 and stage-3 cards wait face up beside you. They are not in your deck.</li>
+<li>Only <b>one Kimuro per family</b> can evolve: your bond. Only that Kimuro can later become stage 3.</li>
+<li>Evolving costs Energy <b>and</b> the Kimuro's action. Not in round 1.</li></ul>
+
+<h3>End of the round and how to win</h3><ol>
+<li><b>Land count:</b> at each land, take your highest Might there, +1 for each other Kimuro of yours there (Ready or Spent).</li>
+<li>The higher count <b>holds</b> the land and gains its Renown. Your own Trailhead never scores for you.</li>
+<li>If you hold the Heart with no enemy there, it scores only 1.</li>
+<li><b>Win:</b> 12 or more Renown and more than your rival.</li>
+<li>You may save up to 2 Energy. The rest is lost.</li></ol>
+<p>Round 5 is always the last round. After it, more Renown wins. Tied? More lands held at the end of round 5 wins (your Trailhead counts here). Still tied? You share the victory.</p>
+
+<div class="quick"><h3>Quick reference: Wildlands</h3><ol>
+<li>Round start: Tired Kimuro return · +3 Energy (save up to 2) · draw 1 · ready all.</li>
+<li>One action at a time: Deploy · Move · Clash · Evolve · Ability · Tactic · Pass.</li>
+<li>Might 2 / 3 / 4, +1 on its home land.</li>
+<li>Clash: each side may add one card. Attacker wins: defender Tired, +1 Renown. Defender wins: attacker pushed back.</li>
+<li>Round end: highest Might +1 per other Kimuro holds the land. Your Trailhead never scores. A Heart held alone scores 1.</li>
+<li>12+ Renown and ahead at a round end wins. After round 5: most Renown wins.</li></ol></div>
+</section>
+
+<section class="block demo" id="wild-demo">
+<h2>Play a demo: Wildlands</h2>
+<p class="lead">Pick a deck and press New game. Your Kimuro are at the bottom of each land. Tap a glowing Kimuro or card to see its moves. In a clash you choose a card to add, and the rival chooses at the same time.</p>
+<div id="wild-game" class="game gB"><noscript>Turn on JavaScript to play the demo.</noscript></div>
+</section>
+</div>
+<footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer>
+<script src="play-cards.js" defer></script>
+</body></html>
