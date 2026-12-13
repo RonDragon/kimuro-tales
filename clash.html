@@ -1,0 +1,258 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="canonical" href="https://rondragon.github.io/kimuro-tales/clash.html"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimuro Clash card game | Kimuro Tales</title><meta name="description" content="Kimuro Clash: a simple card battle for 2 players, ages 7+. Learn it in one minute and play a demo against the computer.">
+<meta property="og:title" content="Kimuro Clash card game | Kimuro Tales"><meta property="og:description" content="Kimuro Clash: a simple card battle for 2 players, ages 7+. Learn it in one minute and play a demo against the computer."><meta property="og:image" content="https://rondragon.github.io/kimuro-tales/img/logo.png"><meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script>/* Page guard (5.12.2026): the site swaps pages without reloading (so the music never stops).
+   Every loop, timer, listener and observer a page starts is tagged with the page it belongs to,
+   and KPAGE.next() stops all of them when the visitor leaves that page. Scripts that must live on
+   (music, living backgrounds) run inside KPAGE.keep(). */
+(function(){if(window.KPAGE)return;
+var W=window,D=document,gen=0,perm=0,RAF=W.requestAnimationFrame.bind(W),CAF=W.cancelAnimationFrame.bind(W),
+ST=W.setTimeout.bind(W),SI=W.setInterval.bind(W),CT=W.clearTimeout.bind(W),CI=W.clearInterval.bind(W),
+timers=[],intervals=[],listeners=[],observers=[];
+function g(){return perm?-1:gen}
+W.requestAnimationFrame=function(cb){var my=g();return RAF(function(t){if(my===-1||my===gen)cb(t)})};
+W.setTimeout=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=ST(function(){if(my===-1||my===gen)typeof cb==='function'?cb.apply(W,a):0},ms);if(my!==-1)timers.push(id);return id};
+W.setInterval=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=SI(function(){typeof cb==='function'&&cb.apply(W,a)},ms);if(my!==-1)intervals.push(id);return id};
+[W,D].forEach(function(o){var add=o.addEventListener.bind(o);o.addEventListener=function(t,f,opt){if(g()!==-1)listeners.push([o,t,f,opt]);return add(t,f,opt)}});
+['ResizeObserver','IntersectionObserver','MutationObserver'].forEach(function(n){var C=W[n];if(!C)return;W[n]=function(cb,o){var ob=new C(cb,o);if(g()!==-1)observers.push(ob);return ob};W[n].prototype=C.prototype});
+W.KPAGE={raw:{raf:RAF,caf:CAF,setTimeout:ST},
+ keep:function(f){perm++;try{f()}finally{perm--}},
+ next:function(){gen++;timers.splice(0).forEach(CT);intervals.splice(0).forEach(CI);
+  listeners.splice(0).forEach(function(l){try{l[0].removeEventListener(l[1],l[2],l[3])}catch(e){}});
+  observers.splice(0).forEach(function(o){try{o.disconnect()}catch(e){}});
+  D.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})}};
+})();
+</script><style>
+/* Home: stepping into the world at dusk (owner 5.12.2026: the old home looked dated). One bold element = the hero parade of paintings. */
+.hw{--ink:#14204a;--dusk:#2d1f63;--gold:#ffcc4d;--mist:#e9e4ff;--soft:#b9b3e0;background:linear-gradient(180deg,#14204a 0,#1d1a52 40%,#2d1f63 100%);color:var(--mist)}
+.hw a{color:inherit}.hw h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 10px;color:#fff;letter-spacing:-.01em}
+.hw .lead{color:var(--soft);max-width:62ch;margin:0 0 22px;font-size:19px}
+.hw .band{padding:72px 0}.hw .band+.band{padding-top:8px}
+.hb{display:inline-block;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;font-size:18px;transition:transform .15s}
+.hb.g{background:var(--gold);color:#1d1a52}.hb.o{border:2px solid rgba(233,228,255,.5);color:#fff}.hb:hover,.hb:focus-visible{transform:translateY(-2px)}
+.hw a:focus-visible,.hw button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* hero */
+.hhero{position:relative;min-height:min(92vh,860px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hhero>img.land{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hhero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,32,74,.92) 0,rgba(20,32,74,.55) 42%,rgba(20,32,74,0) 70%),linear-gradient(0deg,#14204a 0,rgba(20,32,74,0) 30%)}
+.hhero .in{width:100%;max-width:1240px;margin:0 auto;padding:60px 24px 90px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center}
+.hhero h1{margin:0;font-size:clamp(56px,9vw,118px);line-height:.88;letter-spacing:-.03em;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.hhero p{font-size:clamp(18px,2vw,22px);color:#efeaff;max-width:30ch;margin:18px 0 26px}
+.hhero .core{color:var(--gold);font-weight:800;font-size:20px;margin:0 0 6px}
+.parade{position:relative;height:clamp(380px,46vw,560px)}
+.parade a{position:absolute;bottom:0;width:38%;aspect-ratio:2/3;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(5,8,30,.55);border:3px solid rgba(255,255,255,.85);transform-origin:50% 110%;transition:transform .35s cubic-bezier(.2,.8,.2,1),z-index 0s}
+.parade a img{width:100%;height:100%;object-fit:cover;display:block}
+.parade a span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-weight:800;color:#fff;font-size:18px;background:linear-gradient(transparent,rgba(10,12,40,.85))}
+.parade a:nth-child(1){left:0;transform:rotate(-14deg) translateY(30px);z-index:1}.parade a:nth-child(2){left:15%;transform:rotate(-7deg) translateY(8px);z-index:2}
+.parade a:nth-child(3){left:31%;transform:rotate(0);z-index:5;width:40%}.parade a:nth-child(4){left:47%;transform:rotate(7deg) translateY(8px);z-index:2}
+.parade a:nth-child(5){left:62%;transform:rotate(14deg) translateY(30px);z-index:1}
+.parade a:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,236,170,.55) 48%,transparent 62%);transform:translateX(-120%);transition:transform .7s}
+.parade:hover a:not(:hover){filter:brightness(.62) saturate(.8)}.parade a{transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s,box-shadow .35s}
+.parade a:hover,.parade a:focus-visible{transform:perspective(900px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) translateY(-30px) scale(1.07);z-index:9;box-shadow:0 0 0 3px var(--gold),0 0 40px rgba(255,204,77,.55),0 30px 60px rgba(5,8,30,.6)}
+.parade a:hover:after,.parade a:focus-visible:after{transform:translateX(120%)}
+.parade a.pick{z-index:20;transform:translateY(-40px) scale(1.25)!important;box-shadow:0 0 0 4px #fff,0 0 90px 20px rgba(255,204,77,.9);transition:transform .45s cubic-bezier(.2,.9,.25,1.3),box-shadow .45s}
+.ls a.side .shade{animation:breathe 5s ease-in-out infinite}.ls a.side .shade:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,rgba(160,80,255,.45),transparent 60%);mix-blend-mode:screen;animation:pulse 3.2s ease-in-out infinite}
+.ls a.side .shade img{transform-origin:50% 60%}.ls a.side:hover .shade img{transform:scale(1.04);transition:filter .6s,transform 1.2s}
+@keyframes breathe{50%{transform:scale(1.015)}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:.9}}
+@media(prefers-reduced-motion:reduce){.ls a.side .shade,.ls a.side .shade:after{animation:none}}
+/* Kimuro of the day */
+.kod{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:0;border-radius:30px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(233,228,255,.14)}
+.kod .pic{display:block;aspect-ratio:2/3;background:#2a2560}.kod .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.kod .pic.c{display:flex;align-items:center;justify-content:center;background:#f4efff}.kod .pic.c img{object-fit:contain;width:86%;height:86%}
+.kod .tx{padding:clamp(24px,4vw,54px);align-self:center}.kod .no{color:var(--gold);font-weight:800}.kod h3{font-size:clamp(40px,6vw,72px);line-height:.95;margin:6px 0 10px;color:#fff}
+.kod .cat{color:var(--soft);margin:0 0 24px;font-size:19px}
+/* three kinds */
+.kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kinds a{position:relative;display:block;aspect-ratio:3/4;border-radius:26px;overflow:hidden;text-decoration:none}
+.kinds img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.kinds a:hover img{transform:scale(1.05)}
+.kinds img.kspr{inset:auto;left:18%;top:12%;width:64%;height:auto;object-fit:contain;filter:drop-shadow(0 0 24px rgba(255,240,180,.6))}.kinds a:hover img.kspr{transform:translateY(-6px)}
+.kinds .t{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 22px;background:linear-gradient(transparent,rgba(12,14,45,.92) 55%)}
+.kinds b{display:block;font-size:32px;color:#fff;line-height:1}.kinds .t span{display:block;color:#ddd6ff;margin-top:8px;font-size:17px;line-height:1.45}
+/* light and shadow */
+.ls{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ls .side{border-radius:28px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(233,228,255,.14);display:flex;flex-direction:column}
+.ls .gaterow{display:flex;height:440px;min-height:0;padding:0;margin:0}.ls .gate{flex:1}
+.ls .tx{padding:22px 24px 26px}.ls h3{margin:0 0 6px;font-size:28px;color:#fff}.ls p{color:var(--soft);margin:0 0 16px}
+.ls .shade{position:relative;display:block;height:440px;overflow:hidden}.ls .shade img{width:100%;height:100%;object-fit:cover;filter:brightness(.5) saturate(.8);transition:filter .6s}
+.ls a.side:hover .shade img,.ls a.side:focus-visible .shade img{filter:brightness(.95)}.ls a.side{text-decoration:none;background:linear-gradient(180deg,#1a0d2e,#2a1446)}
+/* lands */
+.lstrip{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(200px,22vw,260px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-color:var(--gold) transparent}
+.lstrip a{position:relative;display:block;aspect-ratio:3/4;border-radius:22px;overflow:hidden;scroll-snap-align:start;text-decoration:none}
+.lstrip img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.lstrip a:hover img{transform:scale(1.06)}
+.lstrip span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;font-weight:800;font-size:19px;color:#fff;background:linear-gradient(transparent,rgba(10,12,40,.85))}
+/* games */
+.hw .gm{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.hw .gm a{display:block;border-radius:26px;padding:30px;text-decoration:none}
+.hw .gm a:first-child{background:var(--gold);color:#1d1a52}.hw .gm a:last-child{background:rgba(255,255,255,.07);border:1px solid rgba(233,228,255,.18);color:var(--mist)}
+.hw .gm b{display:block;font-size:30px;line-height:1.05;margin-bottom:8px}
+.hw .leg{margin:0}
+@media(max-width:860px){.hhero .in{grid-template-columns:1fr;padding-top:40px}.hhero:after{background:linear-gradient(0deg,#14204a 0,rgba(20,32,74,.7) 55%,rgba(20,32,74,.35))}
+ .parade{height:340px}.kod,.ls,.hw .gm{grid-template-columns:1fr}.kod .pic{aspect-ratio:4/3}.kinds{grid-template-columns:1fr;}.kinds a{aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){.hw *{transition:none!important}}
+/* games page keeps the old light cards */
+.gpg .gm{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.gpg .gm>div,.gpg .gm>a{display:block;background:#fff;border-radius:22px;padding:18px;text-decoration:none;color:inherit;border:3px solid var(--c,#ffd46b)}
+.gpg .gm b{display:block;font-size:22px;line-height:1.15;margin:6px 0 8px}
+.gpg .packs{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));margin:8px 0 30px}.gpg .packs a{display:block;background:#fff;border-radius:18px;padding:10px;text-decoration:none;color:inherit;border:3px solid #ffd46b;transition:transform .2s}
+.gpg .packs a:hover,.gpg .packs a:focus-visible{transform:translateY(-3px)}.gpg .packs img{display:block;width:100%;height:auto;aspect-ratio:210/297;object-fit:cover;border-radius:10px;background:#f4eee0}
+.gpg .packs b{display:block;font-size:18px;margin:8px 2px 2px}.gpg .packs small{display:block;color:var(--muted);margin:0 2px 4px;line-height:1.3}.gpg .soon{display:inline-block;background:#eef;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700;color:#5a2a8a}
+</style><link rel="stylesheet" href="clash.css"></head><body><header class="top"><div class="wrap"><a href="index.html"><img class="logo" src="img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="index.html">Home</a><a href="kimurodex.html">Kimurodex</a><a href="lands.html">Lands</a><a href="types.html">Types</a><a href="guardians.html">Guardians</a><a href="spirits.html">Spirits</a><a href="games.html" class=on>Games</a></nav></div></header><button class="mus" type="button" data-m="audio/music/hub.mp3" aria-pressed="false">&#127925; Music</button>
+<div class="wrap clash">
+<div class="hero"><h1>Kimuro Clash</h1><p>A card battle for 2 players. Ages 7+. About 15 minutes.</p>
+<p class="cta2"><a class="btn" href="#demo">Play a demo</a> <a class="btn alt" href="#learn">Learn in 1 minute</a></p></div>
+
+<h2 class="sec" id="learn">Learn in 1 minute</h2>
+<p class="lead2">It's like rock, paper, scissors with Kimuro. Every round, you pick one of 3 cards:</p>
+<div class="acts"><div class="ac"><img src="img/clash/a_attack_0.webp" alt="Attack card" loading=lazy><b>Attack</b><span>Hit your rival!</span></div><div class="ac"><img src="img/clash/a_guard_0.webp" alt="Guard card" loading=lazy><b>Guard</b><span>Stop an Attack and get 1 spark.</span></div><div class="ac"><img src="img/clash/a_charge_0.webp" alt="Charge card" loading=lazy><b>Charge</b><span>Get 2 sparks.</span></div></div>
+<div class="rps"><span><b class="r">Attack</b> beats <b class="y">Charge</b></span><span><b class="b">Guard</b> stops <b class="r">Attack</b></span><span><b class="y">Charge</b> makes you stronger</span></div>
+<ol class="steps"><li><i>&#128101;</i><b>Pick a team</b>Each player gets 3 Kimuro and 1 Guardian.</li><li><i>&#129323;</i><b>Choose in secret</b>Both players pick an action card, then show it at the same time. You can't use the same card two rounds in a row.</li><li><i>&#9889;</i><b>Grow with sparks</b>Sparks make your Kimuro evolve. It gets bigger, stronger and gets more hearts.</li><li><i>&#11088;</i><b>Signature Move</b>In its final form, your Kimuro can pay sparks for its special move. Guard can't stop it!</li><li><i>&#128564;</i><b>Tired? Next one!</b>When all its hearts are hit, your Kimuro gets tired. Your next Kimuro comes in, you get 3 sparks, and your Guardian wakes up to help once.</li><li><i>&#127942;</i><b>Win</b>Tire out all 3 of your rival's Kimuro.</li></ol>
+<h2 class="sec">How to read a card</h2>
+<div class="readcard"><img src="img/clash/flickcub_1.webp" alt="Flickcub card" loading=lazy><ul><li><b class="r">&#9829; Hearts</b> how many hits it can take.</li><li><b class="r">Red claw</b> how hard its Attack hits.</li><li><b class="y">&#9889; Sparks</b> what it costs to evolve.</li></ul></div>
+
+<h2 class="sec" id="demo">Play a demo</h2>
+<p class="lead2">You play against the computer. You are Player 1.</p>
+<div id="game" class="game"><noscript>Turn on JavaScript to play the demo.</noscript></div>
+
+<h2 class="sec">The fighters</h2>
+<div class="fams"><div class="frow"><h3 style="color:#e26428">Flickcub family</h3><div><img src="img/clash/flickcub_1.webp" alt="Flickcub" loading=lazy><img src="img/clash/flickcub_2.webp" alt="Emberfur" loading=lazy><img src="img/clash/flickcub_3.webp" alt="Pyremanx" loading=lazy></div></div><div class="frow"><h3 style="color:#2896c8">Fluttox family</h3><div><img src="img/clash/fluttox_1.webp" alt="Fluttox" loading=lazy><img src="img/clash/fluttox_2.webp" alt="Windox" loading=lazy><img src="img/clash/fluttox_3.webp" alt="Crystalwing" loading=lazy></div></div><div class="frow"><h3 style="color:#6246be">Sparkusk family</h3><div><img src="img/clash/sparkusk_1.webp" alt="Sparkusk" loading=lazy><img src="img/clash/sparkusk_2.webp" alt="Thunderusk" loading=lazy><img src="img/clash/sparkusk_3.webp" alt="Voltexar" loading=lazy></div></div><div class="frow"><h3 style="color:#468c3c">Veldfawn family</h3><div><img src="img/clash/veldfawn_1.webp" alt="Veldfawn" loading=lazy><img src="img/clash/veldfawn_2.webp" alt="Veldeer" loading=lazy><img src="img/clash/veldfawn_3.webp" alt="Sylvanarch" loading=lazy></div></div><div class="frow"><h3 style="color:#1870c4">Azukit family</h3><div><img src="img/clash/azukit_1.webp" alt="Azukit" loading=lazy><img src="img/clash/azukit_2.webp" alt="Azumaul" loading=lazy><img src="img/clash/azukit_3.webp" alt="Azuravox" loading=lazy></div></div><div class="frow"><h3 style="color:#9254b0">Magmoxling family</h3><div><img src="img/clash/magmoxling_1.webp" alt="Magmoxling" loading=lazy><img src="img/clash/magmoxling_2.webp" alt="Magmoxhorn" loading=lazy><img src="img/clash/magmoxling_3.webp" alt="Magmoxvern" loading=lazy></div></div></div>
+<h2 class="sec">The Legendary Guardians</h2>
+<p class="lead2">Only one of each. Your Guardian wakes up when your first Kimuro gets tired, and helps once.</p>
+<div class="guards"><img src="img/clash/g_akilla.webp" alt="Akilla" loading=lazy><img src="img/clash/g_axon.webp" alt="Axon" loading=lazy><img src="img/clash/g_hunter.webp" alt="Hunter" loading=lazy><img src="img/clash/g_jack.webp" alt="Jack" loading=lazy><img src="img/clash/g_riku.webp" alt="Riku" loading=lazy></div>
+<p class="lead2" style="margin-top:22px"><a href="games.html">&larr; All Kimuro games</a></p>
+</div>
+<script>window.CLASH={"cap": 5, "charge": 2, "block": 1, "comeback": 3, "fam": {"flickcub": {"names": ["Flickcub", "Emberfur", "Pyremanx"], "hearts": [4, 6, 8], "attack": [2, 2, 3], "evolve": [2, 3], "move": {"name": "Wildfire Run", "cost": 2, "hits": 4}, "rule": "Hits 4. It costs only 2 sparks!", "col": "#e26428"}, "fluttox": {"names": ["Fluttox", "Windox", "Crystalwing"], "hearts": [4, 6, 8], "attack": [1, 2, 3], "evolve": [2, 3], "move": {"name": "Gust Glide", "cost": 3, "hits": 4, "shield": 1}, "rule": "Hits 4. Attacks and signature moves can't hit you this round.", "col": "#2896c8"}, "sparkusk": {"names": ["Sparkusk", "Thunderusk", "Voltexar"], "hearts": [4, 6, 8], "attack": [2, 2, 3], "evolve": [2, 3], "move": {"name": "Lightning Leap", "cost": 3, "hits": 5, "first": 1}, "rule": "Hits 5. If this tires your rival, its hit doesn't land.", "col": "#6246be"}, "veldfawn": {"names": ["Veldfawn", "Veldeer", "Sylvanarch"], "hearts": [4, 6, 9], "attack": [1, 2, 3], "evolve": [2, 3], "move": {"name": "Leaf Dance", "cost": 3, "hits": 2, "heal": 3}, "rule": "Remove up to 3 of your hit tokens first. Then hits 2.", "col": "#468c3c"}, "azukit": {"names": ["Azukit", "Azumaul", "Azuravox"], "hearts": [4, 7, 8], "attack": [1, 2, 3], "evolve": [2, 3], "move": {"name": "Splash Pounce", "cost": 3, "hits": 4, "drain": 5}, "rule": "Hits 4. Then your rival loses all its sparks.", "col": "#1870c4"}, "magmoxling": {"names": ["Magmoxling", "Magmoxhorn", "Magmoxvern"], "hearts": [5, 7, 9], "attack": [1, 2, 3], "evolve": [2, 3], "move": {"name": "Blue Flame Stomp", "cost": 4, "hits": 8}, "rule": "Hits 8. The biggest hit of all!", "col": "#9254b0"}}, "guard": {"akilla": {"name": "Akilla", "epi": "the Loyal", "power": "Remove all hit tokens. Gain 3 sparks. Hit for 4 more. You can't get tired this round!", "heal": 9, "take": 0, "sparks": 3, "bonus": 4}, "axon": {"name": "Axon", "epi": "of the Deep", "power": "Take all your rival's sparks. Gain 1 more. Hit for 3 more!", "heal": 0, "take": 5, "sparks": 1, "bonus": 3}, "hunter": {"name": "Hunter", "epi": "the Watcher", "power": "Gain 2 sparks. Hit for 5 more. Guard can't stop your Attack!", "heal": 0, "take": 0, "sparks": 2, "bonus": 5}, "jack": {"name": "Jack", "epi": "the Raven", "power": "Gain 4 sparks. See your rival's card before you choose. Hit for 3 more!", "heal": 0, "take": 0, "sparks": 4, "bonus": 3}, "riku": {"name": "Riku", "epi": "the Thunder-Horse", "power": "Gain 5 sparks. Hit for 4 more this round!", "heal": 0, "take": 0, "sparks": 5, "bonus": 4}}};</script><script src="clash.js"></script>
+<footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){
+if(window.KMM){window.KMM.page();return}
+var RAF=window.KPAGE?KPAGE.raw.raf:requestAnimationFrame.bind(window);
+var a=new Audio(),V=.35,on=false,b=null,fadeT=0,pos={};a.loop=true;a.volume=V;
+try{on=localStorage.getItem('km_music')==='1'}catch(e){}
+function set(v){on=v;try{localStorage.setItem('km_music',v?'1':'0')}catch(e){}show()}
+function show(){if(!b)return;var p=on&&!a.paused;b.classList.toggle('on',p);b.setAttribute('aria-pressed',p);b.innerHTML=p?'&#127925; Music on':'&#127925; Music'}
+function abs(u){return new URL(u,location.href).href}
+function fade(to,ms,cb){var me=++fadeT,from=a.volume,t0=performance.now();(function st(t){if(me!==fadeT)return;var k=Math.max(0,Math.min(1,(t-t0)/ms));a.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)RAF(st);else if(cb)cb()})(t0)}
+function start(){a.play().then(function(){show();fade(V,700)}).catch(function(){show()})}
+function play(src){src=abs(src);if(a.dataset.s===src){if(a.paused){a.volume=0;start()}else{fade(V,300)}return}
+ var go=function(){if(a.dataset.s)pos[a.dataset.s]=a.currentTime;a.dataset.s=src;a.src=src;a.volume=0;var t=pos[src]||0;if(t){a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);try{a.currentTime=t}catch(e){}})}start()};if(!a.paused&&a.dataset.s)fade(0,500,go);else go()}
+function page(){b=document.querySelector('.mus');if(!b)return;
+ b.onclick=function(){if(on&&!a.paused){fade(0,300,function(){a.pause();show()});set(false)}else{set(true);play(b.dataset.m)}};
+ document.querySelectorAll('[data-land-music]').forEach(function(x){x.onclick=function(){b.dataset.m=x.getAttribute('data-land-music');set(true);play(b.dataset.m)}});
+ if(on)play(b.dataset.m);show()}
+document.addEventListener('kimuro-cry',function(e){var c=e.detail;fade(.08,150);function back(){fade(V,600)}c.addEventListener('ended',back);c.addEventListener('error',back)});
+window.KMM={page:page,audio:a};page();
+/* soft page change: the page content is swapped without reloading, so the music never stops */
+var busy=false,PF={};
+function get(url){url=url.split('#')[0];if(!PF[url])PF[url]=fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||'html'))throw 0;return r.text()}).catch(function(e){delete PF[url];throw e});return PF[url]}
+function near(e){var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target)return;var u=new URL(l.getAttribute('href'),location.href);if(u.origin===location.origin&&/(\.html|\/)$/.test(u.pathname)&&u.pathname!==location.pathname)get(u.href).catch(function(){})}
+document.addEventListener('pointerover',near,{passive:true});document.addEventListener('touchstart',near,{passive:true});document.addEventListener('focusin',near);
+function swap(url,push){if(busy)return;busy=true;document.documentElement.style.cursor='progress';
+ get(url).then(function(h){
+  var d=new DOMParser().parseFromString(h,'text/html');if(!d.body||!d.querySelector('.mus'))throw 0;
+  if(push)history.pushState({km:1},'',url);
+  document.title=d.title;var mh=d.querySelector('meta[name=description]'),m0=document.querySelector('meta[name=description]');if(mh&&m0)m0.setAttribute('content',mh.getAttribute('content'));
+  d.querySelectorAll('link[rel=stylesheet]').forEach(function(l){var h2=abs(l.getAttribute('href'));if(![].some.call(document.querySelectorAll('link[rel=stylesheet]'),function(x){return x.href===h2})){var n=document.createElement('link');n.rel='stylesheet';n.href=h2;document.head.appendChild(n)}});
+  if(window.KPAGE)KPAGE.next();
+  [].slice.call(document.head.querySelectorAll('style')).forEach(function(x){x.remove()});[].slice.call(d.head.querySelectorAll('style')).forEach(function(x){document.head.appendChild(x.cloneNode(true))});
+  var B=document.body;[].slice.call(B.attributes).forEach(function(x){B.removeAttribute(x.name)});[].slice.call(d.body.attributes).forEach(function(x){B.setAttribute(x.name,x.value)});
+  B.innerHTML=d.body.innerHTML;
+  B.querySelectorAll('script').forEach(function(sc){var ty=sc.getAttribute('type');if(ty&&!/javascript|module/.test(ty))return;var n=document.createElement('script');if(sc.getAttribute('src')){n.src=abs(sc.getAttribute('src'));n.async=false}else n.text=sc.text;sc.replaceWith(n)});
+  var hs=new URL(url).hash,el=hs&&document.getElementById(decodeURIComponent(hs.slice(1)));if(el)el.scrollIntoView();else window.scrollTo(0,0);busy=false;document.documentElement.style.cursor=''
+ }).catch(function(){busy=false;document.documentElement.style.cursor='';location.href=url})}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target||l.hasAttribute('download'))return;
+ var u=new URL(l.getAttribute('href'),location.href);if(u.origin!==location.origin||!/(\.html|\/)$/.test(u.pathname))return;
+ if(u.pathname===location.pathname&&u.search===location.search){if(u.hash)return}
+ e.preventDefault();swap(u.href,true)});
+history.scrollRestoration='manual';
+window.addEventListener('popstate',function(){swap(location.href,false)});
+});</script><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){(function(){
+/* Living backgrounds (owner 2.12.2026): the place moves, the creature never does. Masks + settings: img/alive/ (scenes_art/alive_masks.py). */
+if(window.KAL){window.KAL.scan();return;}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){window.KAL={scan:function(){}};return;}
+var VS='attribute vec2 p;varying vec2 uv;uniform vec4 C;void main(){vec2 q=vec2(p.x*.5+.5,.5-p.y*.5);uv=C.xy+q*C.zw;gl_Position=vec4(p,0,1);}';
+var FS='precision highp float;varying vec2 uv;uniform sampler2D I,M;uniform float t;uniform vec4 U,G,F;'+
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}'+
+'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}'+
+'float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=.5;}return s;}'+
+'void main(){vec4 m=texture2D(M,uv);float mv=1.-m.a;vec2 d=vec2(0);'+
+'d+=m.r*vec2(fb(uv*6.+vec2(t*.3,0.))-.5+.35*sin(uv.y*18.+t*1.1)*G.w,fb(uv*6.+vec2(9.,t*.25))-.5)*.008;'+
+'d+=m.g*vec2(fb(uv*vec2(3.,5.)+t*U.xy)-.5,fb(uv*vec2(3.,5.)+vec2(5.,3.)+t*U.xy)-.5)*.022;'+
+'d.x+=m.b*F.x*sin(uv.y*160.-t*7.)*.0012;'+
+'vec4 c=texture2D(I,uv+d*mv);float pu=.5+.5*sin(t*1.7+fb(uv*5.+t*.2)*7.);'+
+'if(U.z>.5)c.rgb+=m.b*mv*pu*G.rgb*1.1;'+
+'c.rgb+=m.b*mv*pow(n(uv*90.+t*1.3),8.)*1.2*step(.9,G.r*G.g*G.b+.1);'+
+'if(F.y>0.){float r=pow(max(0.,sin((uv.x-uv.y*.45)*14.+t*.25+fb(uv*1.5)*2.)),8.)*(1.-uv.y*.7);c.rgb+=r*.08*F.y*vec3(1.,.95,.75);}'+
+'if(F.z>0.){float ca=pow(abs(sin(fb(uv*9.+vec2(t*.2,t*.15))*9.)),12.);c.rgb+=F.z*mv*ca*vec3(.3,.4,.3)*(1.-uv.y*.6);}'+
+'if(F.w>0.){float fl=pow(max(0.,sin(t*.7)*sin(t*2.3+1.)),24.);c.rgb+=F.w*fl*.35*(1.2-uv.y);}'+
+'gl_FragColor=vec4(c.rgb,1.);}';
+var MAN=null,manP=null,live=[],MAX=4;
+function man(root){if(!manP)manP=fetch(root+'img/alive/alive.json').then(function(r){return r.json()}).then(function(j){MAN=j;return j}).catch(function(){MAN={};return MAN});return manP;}
+function info(img){var s=img.src||img.currentSrc,m=s.match(/^(.*\/)img\/(scenes|lands)\/([^\/?#]+)\.webp/);if(!m||/_s$/.test(m[3]))return null;
+ var name=m[2]=='lands'?'land_'+m[3]:m[3];return{root:m[1],name:name,mask:m[1]+'img/alive/'+name+'.png',src:s,cover:m[2]=='scenes'};}
+function R(a,b){return a+Math.random()*(b-a)}
+function spawn(k,W,H,init){var p={x:R(0,W),y:init?R(0,H):0,f:R(0,6),r:R(.8,2.6),a:R(0,6)};
+ if(k=='embers'||k=='sparks'){p.y=init?p.y:H+8;p.vx=R(-.2,.2);p.vy=R(-1.4,-.4);}
+ else if(k=='ash'){p.y=init?p.y:H+8;p.vx=R(-.3,.3);p.vy=R(-.6,-.2);p.r=R(.8,2);}
+ else if(k=='snow'){p.x=init?p.x:R(-W*.3,W);p.y=init?p.y:-8;p.vx=R(1.2,3);p.vy=R(.8,2.4);p.r=R(.6,3);}
+ else if(k=='rain'){p.x=init?p.x:R(-W*.2,W);p.y=init?p.y:-20;p.vx=R(1.5,2.5);p.vy=R(9,14);p.r=R(6,14);}
+ else if(k=='bubbles'){p.y=init?p.y:H+8;p.vx=0;p.vy=R(-1.1,-.35);p.r=R(1.5,5);}
+ else if(k=='sand'||k=='wind'){p.x=init?p.x:-20;p.y=R(0,H);p.vx=R(2.5,5.5);p.vy=R(-.3,.4);p.r=k=='wind'?R(20,50):R(.6,1.8);}
+ else if(k=='leaves'||k=='petals'){p.y=init?p.y:-8;p.vx=R(-.4,.6);p.vy=R(.4,1.1);p.r=R(3,6);}
+ else{p.y=init?p.y:R(H*.2,H);p.vx=R(-.25,.25);p.vy=R(-.25,.15);p.r=k=='wisps'?R(12,26):R(1.2,2.6);}
+ return p;}
+var NUM={embers:70,ash:40,sparks:45,snow:160,rain:120,bubbles:45,sand:120,wind:14,leaves:22,petals:26,fireflies:30,motes:45,sparkles:40,wisps:10};
+function drawP(cx,ps,k,W,H,t,dp){cx.clearRect(0,0,W,H);cx.globalCompositeOperation=(k=='snow'||k=='leaves'||k=='petals'||k=='rain'||k=='ash'||k=='sand')?'source-over':'lighter';
+ for(var i=0;i<ps.length;i++){var p=ps[i];p.f+=.05;p.x+=(p.vx+(k=='embers'||k=='bubbles'?Math.sin(p.f)*.4:0))*dp;p.y+=p.vy*dp;
+  if(k=='leaves'||k=='petals'){p.x+=Math.sin(p.f)*.8*dp;p.a+=.03;}
+  if(k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps'){p.x+=Math.sin(p.f*.7)*.4;p.y+=Math.cos(p.f*.5)*.3;}
+  var out=p.y<-30||p.y>H+30||p.x<-60||p.x>W+60;if(out){ps[i]=spawn(k,W,H,k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps');continue;}
+  var r=p.r*dp,a;cx.beginPath();
+  if(k=='embers'||k=='sparks'){a=.5+.5*Math.sin(p.f*3);cx.fillStyle='rgba(255,'+(140+a*80|0)+','+(k=='sparks'?120:40)+','+(.3+a*.6)+')';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='ash'){cx.fillStyle='rgba(60,55,55,.5)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='snow'){cx.fillStyle='rgba(255,255,255,'+(.35+p.r/6)+')';cx.arc(p.x,p.y,r*.8,0,7);cx.fill();}
+  else if(k=='rain'){cx.strokeStyle='rgba(200,215,255,.35)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*1.2*dp,p.y-r);cx.stroke();}
+  else if(k=='bubbles'){cx.strokeStyle='rgba(220,250,255,.5)';cx.lineWidth=dp;cx.arc(p.x,p.y,r,0,7);cx.stroke();}
+  else if(k=='sand'){cx.fillStyle='rgba(235,195,130,.55)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='wind'){cx.strokeStyle='rgba(255,255,255,.18)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.quadraticCurveTo(p.x-r*.5,p.y-4*dp,p.x-r,p.y);cx.stroke();}
+  else if(k=='leaves'||k=='petals'){cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=k=='leaves'?'rgba(120,170,60,.85)':'rgba(255,180,210,.85)';cx.ellipse(0,0,r,r*.45,0,0,7);cx.fill();cx.restore();}
+  else{a=Math.max(0,Math.sin(p.f*.8));var col=k=='fireflies'?'230,255,150':k=='wisps'?'200,190,255':k=='sparkles'?'230,240,255':'255,245,200';var R2=r*(k=='wisps'?1:4);
+   var g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,R2);g.addColorStop(0,'rgba('+col+','+(a*(k=='wisps'?.25:.9))+')');g.addColorStop(1,'rgba('+col+',0)');cx.fillStyle=g;cx.arc(p.x,p.y,R2,0,7);cx.fill();}
+ }cx.globalCompositeOperation='source-over';}
+function start(img){if(img.__kal||live.length>=MAX)return;var I=info(img);if(!I)return;img.__kal=1;
+ man(I.root).then(function(M){var S=M[I.name];if(!S||!img.isConnected||live.length>=MAX){img.__kal=0;return;}
+  var box=img.parentNode,cv=document.createElement('canvas'),pc=document.createElement('canvas');
+  if(getComputedStyle(box).position=='static')box.style.position='relative';
+  var cs=getComputedStyle(img);[cv,pc].forEach(function(c){c.setAttribute('aria-hidden','true');c.style.cssText='position:absolute;left:'+img.offsetLeft+'px;top:'+img.offsetTop+'px;width:'+img.offsetWidth+'px;height:'+img.offsetHeight+'px;pointer-events:none;border-radius:inherit;animation:'+cs.animation;});
+  var gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl){img.__kal=0;return;}
+  function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+  var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){img.__kal=0;return;}gl.useProgram(pr);
+  var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  var pl=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(pl);gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+  function U(n){return gl.getUniformLocation(pr,n)}gl.uniform1i(U('I'),0);gl.uniform1i(U('M'),1);
+  function tex(u,im){var t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);
+   [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.LINEAR)});
+   [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.CLAMP_TO_EDGE)});gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);}
+  function ld(s){return new Promise(function(ok,no){var i=new Image();i.crossOrigin='anonymous';i.onload=function(){ok(i)};i.onerror=no;i.src=s})}
+  var st={img:img,cv:cv,pc:pc,gl:gl,on:false,ps:[],k:S.p,iw:1,ih:1};live.push(st);
+  function setp(S){gl.uniform4f(U('U'),S.u[0],S.u[1],S.u[2],0);gl.uniform4f(U('G'),S.g[0],S.g[1],S.g[2],S.sw=='water'?1:0);gl.uniform4f(U('F'),S.f[0],S.f[1],S.f[2],S.f[3]);st.k=S.p;st.ps=[];}
+  function load(I){return Promise.all([ld(I.src),ld(I.mask)]).then(function(a){tex(0,a[0]);tex(1,a[1]);st.iw=a[0].naturalWidth;st.ih=a[0].naturalHeight;st.cover=I.cover;})}
+  setp(S);load(I).then(function(){box.insertBefore(cv,img.nextSibling);box.insertBefore(pc,cv.nextSibling);st.on=true;}).catch(function(){stop(st)});
+  st.mo=new MutationObserver(function(){var J=info(img);if(!J||!MAN[J.name]){stop(st);return;}st.on=false;cv.style.visibility=pc.style.visibility='hidden';setp(MAN[J.name]);var tk=st.tk=(st.tk||0)+1;load(J).then(function(){if(tk!==st.tk||st.dead)return;cv.style.visibility=pc.style.visibility='';st.on=true})});
+  st.mo.observe(img,{attributes:true,attributeFilter:['src']});
+  st.U=U;});}
+function stop(st){st.on=false;st.dead=true;if(st.mo)st.mo.disconnect();var e=st.gl.getExtension('WEBGL_lose_context');if(e)e.loseContext();
+ [st.cv,st.pc].forEach(function(c){if(c.parentNode)c.parentNode.removeChild(c)});st.img.__kal=0;live=live.filter(function(x){return x!==st});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)start(e.target);else live.filter(function(s){return s.img===e.target}).forEach(stop);})},{rootMargin:'100px'});
+var t0=performance.now();
+function frame(){(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);if(document.hidden)return;var t=(performance.now()-t0)/1000;
+ live.slice().forEach(function(st){if(!st.img.isConnected){stop(st);return}if(!st.on)return;var img=st.img,dpr=Math.min(devicePixelRatio||1,1.5),w=img.offsetWidth,h=img.offsetHeight;if(!w||!h)return;
+  var W=Math.round(w*dpr),H=Math.round(h*dpr),cv=st.cv,pc=st.pc,gl=st.gl;
+  if(cv.width!=W||cv.height!=H){cv.width=pc.width=W;cv.height=pc.height=H;[cv,pc].forEach(function(c){c.style.left=img.offsetLeft+'px';c.style.top=img.offsetTop+'px';c.style.width=w+'px';c.style.height=h+'px'});gl.viewport(0,0,W,H);st.ps=[];}
+  var ca=w/h,ia=st.iw/st.ih,ox=0,oy=0,sx=1,sy=1;if(st.cover){if(ca>ia){sy=ia/ca;oy=(1-sy)*.12}else{sx=ca/ia;ox=(1-sx)*.5}}
+  gl.uniform4f(st.U('C'),ox,oy,sx,sy);gl.uniform1f(st.U('t'),t);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  if(!st.ps.length){var n=Math.round((NUM[st.k]||40)*Math.min(1.6,Math.max(.5,w*h/(460*690))));for(var i=0;i<n;i++)st.ps.push(spawn(st.k,W,H,true));}
+  drawP(st.pc.getContext('2d'),st.ps,st.k,W,H,t,W/460);});}
+(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);
+function scan(){document.querySelectorAll('#sci, .land img').forEach(function(i){if(!i.__kio){i.__kio=1;io.observe(i)}});}
+window.KAL={scan:scan};scan();
+})();
+})</script></body></html>
