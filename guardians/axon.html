@@ -132,7 +132,7 @@ function drawP(cx,ps,k,W,H,t,dp){cx.clearRect(0,0,W,H);cx.globalCompositeOperati
   else{a=Math.max(0,Math.sin(p.f*.8));var col=k=='fireflies'?'230,255,150':k=='wisps'?'200,190,255':k=='sparkles'?'230,240,255':'255,245,200';var R2=r*(k=='wisps'?1:4);
    var g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,R2);g.addColorStop(0,'rgba('+col+','+(a*(k=='wisps'?.25:.9))+')');g.addColorStop(1,'rgba('+col+',0)');cx.fillStyle=g;cx.arc(p.x,p.y,R2,0,7);cx.fill();}
  }cx.globalCompositeOperation='source-over';}
-function start(img){if(img.__kal||live.length>=MAX)return;if(img.id!='sci'&&img.offsetWidth<220)return;var I=info(img);if(!I)return;img.__kal=1;
+function start(img){if(img.__kal||live.length>=MAX)return;if(img.id!='sci'&&!img.closest('.land')&&(img.offsetWidth<220||img.id=='scb'||img.classList.contains('bg')||img.closest('.schero,.evo,.grid,.card')))return;if(img.id!='sci'&&!img.closest('.land')&&(img.parentNode.innerText||'').trim())return;var I=info(img);if(!I)return;img.__kal=1;
  man(I.root).then(function(M){var S=M[I.name];if(!S||!img.isConnected||live.length>=MAX){img.__kal=0;return;}
   var box=img.parentNode,cv=document.createElement('canvas'),pc=document.createElement('canvas');
   if(getComputedStyle(box).position=='static')box.style.position='relative';
@@ -168,7 +168,7 @@ function frame(){(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);if(do
   if(!st.ps.length){var n=Math.round((NUM[st.k]||40)*Math.min(1.6,Math.max(.5,w*h/(460*690))));for(var i=0;i<n;i++)st.ps.push(spawn(st.k,W,H,true));}
   drawP(st.pc.getContext('2d'),st.ps,st.k,W,H,t,W/460);});}
 (window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);
-function scan(){document.querySelectorAll('#sci, .land img, img[src*="img/lands/"], img[src*="img/scenes/"], img[src*="img/guardians/"], img[src*="img/spirits/"], img[src*="img/evil/"]').forEach(function(i){if(!i.__kio&&(i.id=='sci'||i.offsetWidth>=220||!i.complete)){i.__kio=1;io.observe(i)}});}
+function scan(){document.querySelectorAll('#sci, .land img, img[src*="img/lands/"], img[src*="img/scenes/"], img[src*="img/guardians/"], img[src*="img/spirits/"], img[src*="img/evil/"]').forEach(function(i){if(!i.__kio&&(i.id=='sci'||i.closest('.land')||(i.id!='scb'&&!i.classList.contains('bg')&&!i.closest('.schero,.evo,.grid,.card')&&(i.offsetWidth>=220||!i.complete)))){i.__kio=1;io.observe(i)}});}
 window.KAL={scan:scan};scan();
 })();
 })</script></body></html>
