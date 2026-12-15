@@ -1,7 +1,7 @@
 /* Kimuro Clash page (clash.html) */
 .clash .cta2{margin-top:14px}.clash .btn.alt{background:#fff;color:var(--purple);border:2px solid var(--purple)}
 .lead2{color:var(--muted);margin:-4px 0 14px}
-.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:520px}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:700px}
 .ac{text-align:center}.ac img{width:100%;border-radius:14px;box-shadow:0 6px 18px rgba(60,20,90,.18)}
 .ac b{display:block;font-size:22px;margin-top:6px}.ac span{color:var(--muted);font-size:16px;line-height:1.3;display:block}
 .rps{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.rps span{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:600}
@@ -27,29 +27,55 @@
 .pk2 img{width:100%;border-radius:11px;display:block}.pk2:hover:not(:disabled){border-color:var(--gold)}
 .pk2:disabled{cursor:default}.pk2 .tg{position:absolute;inset:auto 0 0 0;background:#000b;border-radius:0 0 11px 11px;padding:3px;text-align:center}
 .pk2.me{border-color:#ff8a3c}.pk2.cpu{border-color:#3ca0ff}.pk2.gone img{filter:grayscale(1) brightness(.5)}
-.board{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:start}
-.side{background:#ffffff12;border-radius:16px;padding:10px}.side.me{outline:3px solid #ff8a3c88}.side.cpu{outline:3px solid #3ca0ff88}
-.side .who{font-weight:800;font-size:18px}.side .main{display:flex;gap:10px;margin-top:6px}
-.side .main img{width:150px;border-radius:10px;transition:transform .3s}.side .main img.hit{animation:shake .5s}
-@keyframes shake{20%{transform:translateX(-8px) rotate(-2deg)}40%{transform:translateX(8px) rotate(2deg)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
-.side .nm{font-size:20px;font-weight:800;line-height:1.1}
-.hearts,.sparks{font-size:20px;letter-spacing:1px;line-height:1.2;margin-top:4px;word-break:break-all}
+/* the arena (owner 15.12.2026 upgrade): the rival's land, big Kimuro on glowing spots, a HUD for each side */
+.arena{position:relative;border-radius:18px;overflow:hidden;min-height:540px;padding:10px 12px 14px;background:#1a0f3a var(--bg) center/cover no-repeat;
+  display:grid;grid-template-columns:1fr minmax(170px,210px) 1fr;grid-template-rows:auto 1fr;grid-template-areas:"top top top" "me mid cpu";gap:8px 12px}
+.arena::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0b062040 0%,#0b062066 45%,#0b0620d0 100%);z-index:0;transition:background .4s}
+.arena.evodark::before{background:#05021acc}
+.arena>*{position:relative;z-index:1}
+.atop{grid-area:top;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.atop .land{background:#0b0620b0;border-radius:999px;padding:3px 14px;font-weight:800;font-size:16px}
+.atop .rnd{font-weight:800;color:var(--gold);font-size:18px}
+.atop .opts{margin-left:auto;display:flex;gap:6px}
+.ob{border:2px solid #fff6;background:#0b0620a0;color:#fff;border-radius:999px;padding:2px 12px;font:700 15px 'Baloo 2',sans-serif;cursor:pointer}
+.ob.on{background:var(--gold);color:#2a1050;border-color:var(--gold)}
+.side{display:flex;flex-direction:column;gap:6px;--tc:#ff8a3c}
+.side.me{grid-area:me;align-self:end}.side.cpu{grid-area:cpu;align-self:start;--tc:#3ca0ff}
+.stage{position:relative;height:250px;display:flex;justify-content:center;align-items:flex-end}
+.stage::after{content:'';position:absolute;bottom:2px;left:12%;right:12%;height:40px;border-radius:50%;z-index:-1;
+  background:radial-gradient(ellipse,#ffffff70 0,color-mix(in srgb,var(--tc) 45%,transparent) 45%,transparent 72%)}
+.mon{max-width:100%;height:240px;object-fit:contain;filter:drop-shadow(0 10px 10px #000a);animation:idle 2.8s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes idle{50%{transform:translateY(-6px) scale(1.01)}}
+.hud{background:#0b0620c4;border:2px solid var(--tc);border-radius:14px;padding:6px 10px 8px}
+.hud .who{font-weight:800;font-size:15px;color:#e6dcff}.hud .stg{background:var(--tc);color:#fff;border-radius:999px;padding:0 8px;font-size:13px;margin-left:4px}
+.hud .nm{font-size:22px;font-weight:800;line-height:1.05}
+.hearts,.sparks{font-size:19px;letter-spacing:1px;line-height:1.2;margin-top:2px;word-break:break-all}
 .hearts .h{color:#ff4d63}.hearts .x{color:#ffffff40}.sparks .on{color:#ffd52a;text-shadow:0 0 8px #ffb300}.sparks .off{color:#ffffff30}
-.side .tip{font-size:14px;color:#d9ccf5;line-height:1.25;margin-top:4px}
-.bench{display:flex;gap:6px;margin-top:8px;align-items:end}.bench img{width:44px;border-radius:5px}.bench .t{filter:grayscale(1) brightness(.45)}
-.bench .now{outline:2px solid var(--gold);outline-offset:1px}
-.bench .gd{margin-left:auto;text-align:center;font-size:12px;line-height:1.1}.bench .gd img{width:52px}.bench .gd.sleep img,.bench .gd.used img{filter:grayscale(1) brightness(.5)}
-.mid{text-align:center;min-width:170px}.mid .vs{font-size:26px;font-weight:800;color:var(--gold);margin:4px 0}
-.mid .rev{display:flex;gap:6px;justify-content:center}.mid .rev img{width:84px;border-radius:8px}
-.mid .rev .back{animation:flip .45s}@keyframes flip{from{transform:rotateY(90deg)}to{transform:none}}
+.hud .tip{font-size:13px;color:#d9ccf5;line-height:1.2;margin-top:3px}
+.bench{display:flex;gap:5px;margin-top:6px;align-items:end;flex-wrap:wrap}
+.bm{position:relative;display:inline-block}.bm img{width:40px;border-radius:5px;display:block}.bm i{position:absolute;bottom:-2px;right:-4px;font:800 11px 'Baloo 2',sans-serif;font-style:normal;background:#0b0620;border-radius:6px;padding:0 3px;color:#ff8fa0}
+.bm.t img{filter:grayscale(1) brightness(.45)}.bm.t i{color:#bbb}.bm.now img{outline:2px solid var(--gold);outline-offset:1px}
+.swt{font-size:18px;font-weight:800;margin-left:4px}.swt .on{color:#3fe0a6;text-shadow:0 0 6px #1a9670}.swt .off{color:#ffffff30}
+.bench .gd{margin-left:auto;text-align:center;font-size:11px;line-height:1.1}.bench .gd img{width:44px}.bench .gd.sleep img,.bench .gd.used img{filter:grayscale(1) brightness(.5)}
+.mid{grid-area:mid;align-self:center;text-align:center}.mid .vs{font-size:40px;font-weight:900;color:var(--gold);text-shadow:0 3px 0 #2a1050,0 0 20px #ff9a1f}
+.mid .rev{display:flex;gap:8px;justify-content:center;perspective:600px}.mid .rev img{width:92px;border-radius:9px;box-shadow:0 6px 14px #0008}
+.mid .rev img.down{animation:deal .35s ease-out}
+.mid .rev img.flipping{animation:cflip .3s ease-in-out}
+@keyframes deal{from{transform:translateY(40px) scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes cflip{0%{transform:rotateY(0)}50%{transform:rotateY(90deg) scale(1.1)}100%{transform:rotateY(0) scale(1)}}
 .log{background:#0005;border-radius:14px;padding:10px 14px;margin-top:12px;font-size:17px;line-height:1.4;min-height:60px}
 .log p{margin:2px 0}.log .big{font-size:22px;font-weight:800;color:var(--gold)}
 .ctl{margin-top:12px}.game .ctl .q{font-size:20px;font-weight:800;margin:0 0 6px;padding:0;background:none;border:0;color:#fff;box-shadow:none}
-.hand{display:grid;grid-template-columns:repeat(4,minmax(0,130px));gap:10px}
+.hand{display:grid;grid-template-columns:repeat(5,minmax(0,120px));gap:10px}
 .hand .pk2 .tg{font-size:13px}
+.hand .pk2:not(:disabled):hover{transform:translateY(-8px);transition:transform .15s}
 @media (max-width:760px){
   .acts{gap:8px}.ac b{font-size:18px}.ac span{font-size:14px}
-  .board{grid-template-columns:1fr}.mid{order:-2}.side.cpu{order:-1}.side .main img{width:110px}
+  .arena{grid-template-columns:1fr;grid-template-areas:"top" "cpu" "mid" "me";min-height:0;padding:8px}
+  .side{flex-direction:row;align-items:center}.side.cpu{flex-direction:row-reverse}.side .stage{flex:0 0 42%;height:160px}.side .hud{flex:1;min-width:0}
+  .mon{height:150px}.hud .nm{font-size:19px}.hud .tip{display:none}.mid .rev img{width:72px}.mid .vs{font-size:28px}
+  .hand{grid-template-columns:repeat(5,1fr);gap:5px}.hand .pk2 .tg{font-size:11px}
+  .bm img{width:30px}.bench .gd img{width:32px}.bench .gd{font-size:10px}.swt{font-size:15px}.hearts,.sparks{font-size:16px}
   .pickgrid{grid-template-columns:repeat(3,1fr)}.pickgrid.g5{grid-template-columns:repeat(3,1fr)}
   .hand{grid-template-columns:repeat(4,1fr);gap:6px}.guards img{width:calc(33% - 8px);min-width:0}
 }
@@ -60,13 +86,13 @@
 .fxt{position:absolute;transform:translate(-50%,-50%);z-index:7;pointer-events:none;font:800 44px 'Baloo 2',sans-serif;color:#fff;-webkit-text-stroke:2px #2a1050;text-shadow:0 4px 0 #2a1050,0 0 18px #000;animation:fxup 1.4s ease-out forwards;white-space:nowrap}
 .fxt.dmg{color:#ff4058;font-size:64px}.fxt.blk{color:#9fd4ff;font-size:38px}.fxt.spk{color:#ffd52a;font-size:34px}
 .fxt.heal{color:#8dff7a;font-size:40px}.fxt.tir{color:#c7c7d9;font-size:42px}.fxt.zzz{color:#e2dcff;font-size:28px;animation:fxzzz 1.5s ease-out forwards}
-.fxt.evol{color:#fff36b;font-size:40px}
+.fxt.evol{color:#fff36b;font-size:44px}.fxt.swt{color:#3fe0a6;font-size:40px}.fxt.dmg.huge{font-size:86px;color:#ff2a48}
 @keyframes fxup{0%{opacity:0;transform:translate(-50%,-20%) scale(.4)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}30%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-120%) scale(1)}}
 @keyframes fxzzz{0%{opacity:0;transform:translate(-30%,0)}30%{opacity:1}100%{opacity:0;transform:translate(10%,-140%) rotate(-10deg)}}
 .fxban{position:absolute;left:50%;top:38%;z-index:8;pointer-events:none;transform:translate(-50%,-50%);font:800 52px 'Baloo 2',sans-serif;color:#fff;white-space:nowrap;
   -webkit-text-stroke:2px #2a1050;text-shadow:0 5px 0 var(--c),0 0 30px var(--c),0 0 60px var(--c);animation:fxban 1.3s ease-out forwards}
 @keyframes fxban{0%{opacity:0;transform:translate(-50%,-50%) scale(2.6) rotate(-6deg)}18%{opacity:1;transform:translate(-50%,-50%) scale(.95) rotate(-3deg)}28%{transform:translate(-50%,-50%) scale(1.05) rotate(-3deg)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1.15) rotate(-3deg)}}
-.fxflash{position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:16px;animation:fxflash .45s ease-out forwards}
+.fxflash{position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:18px;animation:fxflash .45s ease-out forwards}
 @keyframes fxflash{from{opacity:.9}to{opacity:0}}
 .fxshield{position:absolute;z-index:4;pointer-events:none;transform:translate(-50%,-50%);border-radius:44%;--c:#5fb6ff;
   background:radial-gradient(ellipse at 50% 40%,transparent 55%,color-mix(in srgb,var(--c) 45%,transparent) 80%,var(--c) 100%);
@@ -76,10 +102,16 @@
 .board.quake{animation:quake .4s}.board.quake2{animation:quake2 .7s}
 @keyframes quake{20%{transform:translate(-6px,3px)}40%{transform:translate(6px,-3px)}60%{transform:translate(-4px,2px)}80%{transform:translate(3px,-1px)}}
 @keyframes quake2{10%{transform:translate(-12px,6px)}25%{transform:translate(12px,-8px)}40%{transform:translate(-10px,4px)}55%{transform:translate(8px,-4px)}70%{transform:translate(-5px,2px)}85%{transform:translate(3px,-1px)}}
-.side .main img.hit{animation:hitk .55s}
+.mon.hit{animation:hitk .55s}
 @keyframes hitk{0%{filter:none}10%{filter:brightness(3) saturate(0);transform:translateX(-10px) rotate(-3deg)}30%{filter:brightness(1.4) sepia(1) hue-rotate(-50deg) saturate(4);transform:translateX(10px) rotate(3deg)}55%{transform:translateX(-6px)}75%{transform:translateX(4px)}100%{filter:none;transform:none}}
-.side .main img.tiredimg{filter:grayscale(1) brightness(.55);transform:rotate(-4deg) translateY(6px);transition:filter .6s,transform .6s}
-.side .main img.evo{animation:evo 1s ease-out}
+.mon.tiredimg{animation:none;filter:grayscale(1) brightness(.55);transform:rotate(-4deg) translateY(6px);transition:filter .6s,transform .6s}
+.mon.evo{animation:evo 1s ease-out}
+.mon.sil{animation:none;filter:brightness(0) invert(1) drop-shadow(0 0 18px #fff6b0)}
+.mon.swout{animation:swout .26s ease-in forwards}.mon.swin{animation:swin .45s ease-out}
+@keyframes swout{to{transform:translateY(30px) scale(.3);opacity:0;filter:brightness(3)}}
+@keyframes swin{0%{transform:translateY(-60px) scale(.4);opacity:0;filter:brightness(3)}60%{transform:translateY(6px) scale(1.06);opacity:1}100%{transform:none;filter:none}}
+.mon.lunge0{animation:lunge0 .35s ease-out}.mon.lunge1{animation:lunge1 .35s ease-out}
+@keyframes lunge0{40%{transform:translate(40px,-24px) scale(1.08)}}@keyframes lunge1{40%{transform:translate(-40px,24px) scale(1.08)}}
 @keyframes evo{0%{filter:brightness(4) saturate(0);transform:scale(.7)}40%{filter:brightness(2);transform:scale(1.12)}100%{filter:none;transform:none}}
 .hearts .brk{display:inline-block;animation:brk .6s ease-out}
 @keyframes brk{0%{color:#ff4d63;transform:scale(1)}30%{color:#fff;transform:scale(1.8) rotate(-15deg);text-shadow:0 0 12px #ff4d63}60%{transform:scale(.6) rotate(20deg)}100%{transform:none}}
