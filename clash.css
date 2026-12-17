@@ -129,3 +129,8 @@
 @keyframes fxgi{0%{transform:scale(.2) rotate(-25deg)}25%{transform:scale(1.1) rotate(4deg)}35%{transform:scale(1) rotate(0)}100%{transform:scale(1.04)}}
 @media (max-width:760px){.fxban{font-size:34px}.fxt{font-size:34px}.fxt.dmg{font-size:48px}.fxguard img{width:160px}}
 @media (prefers-reduced-motion:reduce){.board.quake,.board.quake2{animation:none}}
+
+/* owner 17.12.2026: the two Kimuro face each other; a flipped one still lunges toward its rival */
+.face{display:flex;justify-content:center;align-items:flex-end;height:100%;max-width:100%}.face.flip{transform:scaleX(-1)}
+.face.flip .mon.lunge0{animation-name:lunge0f}.face.flip .mon.lunge1{animation-name:lunge1f}
+@keyframes lunge0f{40%{transform:translate(-40px,-24px) scale(1.08)}}@keyframes lunge1f{40%{transform:translate(40px,24px) scale(1.08)}}

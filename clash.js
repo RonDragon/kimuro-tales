@@ -567,7 +567,9 @@
   }
   function sideHtml(i) {
     var p = S.P[i];
-    var stage = '<div class="stage"><img id="act' + i + '" class="mon' + (p.tired[p.cur] ? ' tiredimg' : '') + '" src="' + fam(p).art[p.st] + '" alt="' + nm(p) + '"></div>';
+    // owner 17.12.2026: the two Kimuro face each other. Most stickers look left; Magmox's look right.
+    var src = fam(p).art[p.st], lookRight = /\/magmox_/.test(src), flip = i === 0 ? !lookRight : lookRight;
+    var stage = '<div class="stage"><span class="face' + (flip ? ' flip' : '') + '"><img id="act' + i + '" class="mon' + (p.tired[p.cur] ? ' tiredimg' : '') + '" src="' + src + '" alt="' + nm(p) + '"></span></div>';
     var hud = '<div class="hud">' + hudHtml(p, i) + '</div>';
     return i === 0 ? hud + stage : stage + hud; // the rival stands high on the right, your Kimuro low on the left
   }
