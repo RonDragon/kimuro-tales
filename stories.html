@@ -1,0 +1,221 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="canonical" href="https://rondragon.github.io/kimuro-tales/stories.html"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read-aloud Kimuro stories | Kimuro Tales</title><meta name="description" content="Short read-aloud picture stories for ages 4-7: Kimuro friends learn to tell the truth and take turns, with sounds and things to tap.">
+<meta property="og:title" content="Read-aloud Kimuro stories | Kimuro Tales"><meta property="og:description" content="Short read-aloud picture stories for ages 4-7: Kimuro friends learn to tell the truth and take turns, with sounds and things to tap."><meta property="og:image" content="https://rondragon.github.io/kimuro-tales/img/stories/shell_7.webp"><meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script>/* Page guard (5.12.2026): the site swaps pages without reloading (so the music never stops).
+   Every loop, timer, listener and observer a page starts is tagged with the page it belongs to,
+   and KPAGE.next() stops all of them when the visitor leaves that page. Scripts that must live on
+   (music, living backgrounds) run inside KPAGE.keep(). */
+(function(){if(window.KPAGE)return;
+var W=window,D=document,gen=0,perm=0,RAF=W.requestAnimationFrame.bind(W),CAF=W.cancelAnimationFrame.bind(W),
+ST=W.setTimeout.bind(W),SI=W.setInterval.bind(W),CT=W.clearTimeout.bind(W),CI=W.clearInterval.bind(W),
+timers=[],intervals=[],listeners=[],observers=[];
+function g(){return perm?-1:gen}
+W.requestAnimationFrame=function(cb){var my=g();return RAF(function(t){if(my===-1||my===gen)cb(t)})};
+W.setTimeout=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=ST(function(){if(my===-1||my===gen)typeof cb==='function'?cb.apply(W,a):0},ms);if(my!==-1)timers.push(id);return id};
+W.setInterval=function(cb,ms){var my=g(),a=[].slice.call(arguments,2);var id=SI(function(){typeof cb==='function'&&cb.apply(W,a)},ms);if(my!==-1)intervals.push(id);return id};
+[W,D].forEach(function(o){var add=o.addEventListener.bind(o);o.addEventListener=function(t,f,opt){if(g()!==-1)listeners.push([o,t,f,opt]);return add(t,f,opt)}});
+['ResizeObserver','IntersectionObserver','MutationObserver'].forEach(function(n){var C=W[n];if(!C)return;W[n]=function(cb,o){var ob=new C(cb,o);if(g()!==-1)observers.push(ob);return ob};W[n].prototype=C.prototype});
+W.KPAGE={raw:{raf:RAF,caf:CAF,setTimeout:ST},
+ keep:function(f){perm++;try{f()}finally{perm--}},
+ next:function(){gen++;timers.splice(0).forEach(CT);intervals.splice(0).forEach(CI);
+  listeners.splice(0).forEach(function(l){try{l[0].removeEventListener(l[1],l[2],l[3])}catch(e){}});
+  observers.splice(0).forEach(function(o){try{o.disconnect()}catch(e){}});
+  D.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})}};
+})();
+</script><style>.st{--night:#14204a;--sand:#fff4dc;--gold:#ffc83a;max-width:1180px;margin:0 auto;padding:0 18px 70px}
+.st h1{font-size:clamp(34px,5vw,54px);line-height:1.05;margin:34px 0 6px;color:#0b2470}.st .sub{font-size:20px;color:var(--muted);margin:0 0 26px;max-width:56ch}
+.st button{font-family:inherit;cursor:pointer}.st button:focus-visible{outline:4px solid #e56a00;outline-offset:3px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px}
+.bk{border:0;padding:0;text-align:left;background:var(--night);color:#fff;border-radius:22px;overflow:hidden;display:block;width:100%;transition:transform .18s}.bk:hover{transform:translateY(-4px)}
+.bk img{display:block;width:100%;aspect-ratio:1792/874;object-fit:cover}.bk span{display:block;padding:0 22px}.bk .t{font-size:30px;font-weight:800;line-height:1.1;padding-top:16px}.bk .a{font-size:18px;color:#d5dcff;padding-top:4px}.bk .go{font-weight:800;font-size:19px;color:var(--gold);padding-bottom:20px;padding-top:10px}
+.rd[hidden],.shelfbox[hidden]{display:none}.rd{padding-top:18px}
+.rd .bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.rd .bar h2{margin:0;font-size:clamp(22px,3vw,32px);line-height:1.1;flex:1 1 220px;color:#0b2470}
+.pb{border:2px solid #0b2470;background:#fff;color:#0b2470;border-radius:999px;min-height:48px;padding:6px 18px;font-size:17px;font-weight:800}.pb[aria-pressed=true]{background:#0b2470;color:#fff}.pb.main{background:var(--gold);border-color:var(--gold);color:#14204a;font-size:20px;min-height:56px;padding:8px 26px}.bar .mus{position:static;min-height:48px;box-shadow:none;opacity:1}.pb:disabled{opacity:.35;cursor:default}
+.pic{position:relative;border-radius:24px;overflow:hidden;background:var(--night);aspect-ratio:1792/874}.pic img{width:100%;height:100%;display:block;transition:opacity .3s}.pic.ch img{opacity:0}
+.hot{position:absolute;border:0;background:transparent;padding:0;border-radius:40%}.hot:after{content:attr(data-n);position:absolute;left:50%;top:-6px;transform:translate(-50%,-100%) scale(.7);opacity:0;background:#fff;color:#14204a;font-weight:800;font-size:18px;border-radius:999px;padding:3px 14px;white-space:nowrap;transition:.18s;pointer-events:none}.hot.on:after,.hot:focus-visible:after{opacity:1;transform:translate(-50%,-100%)}
+.dr{position:absolute;width:3.5%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:transparent;border-radius:50%;padding:0;color:#fff;font-weight:800;font-size:clamp(11px,1.7vw,22px);line-height:1}.dr.on{background:#0b2470;animation:pop .3s}
+@keyframes pop{50%{transform:translate(-50%,-50%) scale(1.35)}}
+.tx{font-size:clamp(22px,2.6vw,31px);line-height:1.45;color:#2a1846;margin:18px 4px 8px;min-height:6.2em}.tx p{margin:0 0 .18em;padding:2px 12px;border-radius:12px;transition:background .2s}.tx p.on{background:#ffe9a8}
+.ft{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:56px}.ft .n{font-weight:800;font-size:18px;color:var(--muted)}
+.end{background:var(--night);color:#fff;border-radius:24px;padding:30px clamp(20px,4vw,48px)}.end h3{font-size:34px;margin:0 0 4px;line-height:1.1}.end p{color:#d5dcff;font-size:19px;margin:0 0 14px}.end ol{font-size:clamp(20px,2.4vw,26px);padding-left:1.3em;margin:0 0 22px}.end li{margin:0 0 10px}
+@media(max-width:640px){.st{padding:0 12px 80px}.pic{border-radius:16px;margin:0 -4px}.rd .bar .pb{padding:6px 14px;font-size:16px}.tx{min-height:9.5em;margin-left:0;margin-right:0}.tx p{padding:2px 8px}}
+@media(prefers-reduced-motion:reduce){.st *{transition:none!important;animation:none!important}}
+</style></head><body><header class="top"><div class="wrap"><a href="index.html"><img class="logo" src="img/logo_small.png" alt="Kimuro Tales"></a><nav><a href="index.html">Home</a><a href="kimurodex.html">Kimurodex</a><a href="lands.html">Lands</a><a href="types.html">Types</a><a href="guardians.html">Guardians</a><a href="spirits.html">Spirits</a><a href="stories.html" class=on>Stories</a><a href="games.html">Games</a></nav></div></header><button class="mus" type="button" data-m="audio/music/coral_bay.mp3" aria-pressed="false">&#127925; Music</button><main class="st" id="st"><div class="shelfbox" id="shelf"><h1>Kimuro stories</h1><p class="sub">Short stories to read together, for ages 4 to 7. Let us read to you, or turn the pages yourself. Tap the Kimuro to hear them!</p><div class="shelf" id="books"></div></div>
+<section class="rd" id="rd" hidden aria-live="off"><div class="bar"><button class="pb" type="button" id="back">All stories</button><h2 id="ti" tabindex="-1"></h2><button class="pb" type="button" id="fx" aria-pressed="true">Sounds on</button><button class="pb main" type="button" id="play">Read to me</button></div>
+<div id="pg"><div class="pic" id="pic"><img id="im" alt=""></div><div class="tx" id="tx"></div></div><div id="end" class="end" hidden></div>
+<div class="ft"><button class="pb main" type="button" id="prev">Back</button><span class="n" id="num"></span><button class="pb main" type="button" id="next">Next</button></div></section></main>
+<footer><div class="wrap"><p><b>Kimuro Tales</b> - original creatures and stories for curious kids.</p><p>Printable adventures: <a href="https://www.etsy.com/shop/KimuroFriends" target="_blank" rel="noopener">our Etsy shop</a>. All Kimuro are original characters.</p><p class="soc" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:10px 0"><span style="font-weight:700">Follow Kimuro Tales:</span> <a href="https://www.instagram.com/kimuro.tales" target="_blank" rel="noopener me" aria-label="Kimuro Tales on Instagram" style="display:inline-flex;align-items:center;gap:7px;padding:4px 13px 4px 4px;border-radius:999px;border:1px solid currentColor;text-decoration:none;font-weight:700"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="flex:none;display:block"><circle cx="12" cy="12" r="12" fill="#d62976"/><rect x="6.5" y="6.5" width="11" height="11" rx="3.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15.3" cy="8.7" r=".9" fill="#fff"/></svg><span>Instagram</span></a></p><p class="rights">&copy; 2026 Kimuro Tales. All rights reserved. The Kimuro characters, names, artwork, stories, cries and music on this site are original works and may not be copied or used without written permission. <a href="https://rondragon.github.io/kimuro-tales/rights.html">Rights &amp; permissions</a></p></div></footer><script>(function(){
+var B=[{"id": "shell", "title": "The Shell That Sang", "about": "A story about taking turns", "land": "Coral Bay", "cover": "img/stories/shell_7.webp", "who": ["Sparkusk", "Azukit", "Fluttox"], "pages": [{"img": "img/stories/shell_1.webp", "lines": ["One morning, Sparkusk found a big shell on the beach.", "Sparkusk walked around it once. Twice. Three times. Then it put one ear close.", "“Ooooh! The shell is singing!”"], "fx": ["", "", "shellsong"], "bed": "waves", "box": [["sparkusk", 46.5, 36.6, 28.6, 41.2]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_2.webp", "lines": ["Azukit hurried over. Fluttox did three flips and landed beside them.", "“Can we hear it too?” asked Azukit.", "“After my turn,” said Sparkusk."], "fx": ["flips", "", ""], "bed": "waves", "box": [["sparkusk", 50.2, 38.3, 18.0, 37.8], ["azukit", 73.5, 52.9, 18.1, 33.0], ["fluttox", 66.9, 24.1, 10.2, 21.1]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_3.webp", "lines": ["Sparkusk listened to one song. Then another song.", "“Just one more!” said Sparkusk.", "Drip, drip, drip went Azukit’s tail. Azukit waited and waited."], "fx": ["shellsong", "", "drip3"], "bed": "waves", "box": [["sparkusk", 49.6, 36.6, 19.8, 37.8], ["azukit", 75.9, 52.9, 13.3, 33.0], ["fluttox", 66.5, 71.4, 8.7, 20.1]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_4.webp", "lines": ["Swish! The sea came a little closer.", "“When the water fills the shell, it can’t sing,” said Azukit.", "“Just one more!” said Sparkusk. So Azukit and Fluttox walked away."], "fx": ["swish", "", ""], "bed": "waves", "box": [["sparkusk", 49.6, 36.6, 19.8, 37.8], ["azukit", 75.8, 49.2, 19.1, 30.9], ["fluttox", 68.4, 70.9, 8.3, 18.9]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_5.webp", "lines": ["Then the shell sang its funniest song. Bloop-bloop-BLOOP!", "“Did you hear that?” laughed Sparkusk.", "But its friends were gone. And the song wasn’t so funny anymore."], "fx": ["bloop", "", ""], "bed": "waves", "box": [["sparkusk", 48.8, 30.9, 30.9, 52.6]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_6.webp", "lines": ["Sparkusk ran to its friends. “I took all the turns. That wasn’t fair. I’m sorry. Now you each get a turn!”", "“How long is a turn?” asked Fluttox.", "“Ten drips of my tail!” said Azukit."], "fx": ["", "", ""], "bed": "waves", "box": [["sparkusk", 49.4, 40.0, 20.0, 37.8], ["azukit", 75.2, 48.2, 15.9, 31.9], ["fluttox", 67.7, 71.4, 8.0, 20.1]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/shell_7.webp", "lines": ["Drip, drip, drip... ten drips for Azukit! Drip, drip, drip... ten drips for Fluttox!", "Swish! The water was very close. There was time for just one last turn.", "“Let’s all listen together!” said Sparkusk. Bloop-bloop-BLOOP!"], "fx": ["drip3", "swish", "bloop"], "bed": "waves", "box": [["azukit", 48.9, 42.2, 16.0, 29.9], ["sparkusk", 68.9, 41.2, 20.8, 37.8], ["fluttox", 62.7, 67.5, 8.5, 18.9]], "drops": [[57.76, 93.25], [61.22, 93.25], [64.68, 93.25], [68.14, 93.25], [71.6, 93.25], [75.06, 93.25], [78.52, 93.25], [81.98, 93.25], [85.44, 93.25], [88.9, 93.25]], "voice": [true, true, true]}, {"img": "img/stories/shell_8.webp", "lines": ["The sea covered the shell. “Tomorrow’s waves will be small,” Azukit whispered to a sleeping crab.", "“And when the sea goes out, the shell will sing again!” said Fluttox.", "“And tomorrow,” said Sparkusk, “Azukit goes first!”"], "fx": ["swish", "", "magic"], "bed": "waves", "box": [["azukit", 70.6, 35.9, 18.0, 29.9], ["sparkusk", 53.5, 46.0, 16.9, 35.5], ["fluttox", 71.5, 71.5, 8.8, 19.5]], "drops": [], "voice": [true, true, true]}], "talk": ["How did Azukit feel while waiting? How could you tell?", "Why wasn’t the funny song funny anymore?", "What can help you wait for your turn?"]}, {"id": "wind", "title": "The Day the Wind Didn’t Blow", "about": "A story about telling the truth", "land": "Verdant Valley", "cover": "img/stories/wind_8.webp", "who": ["Flickcub", "Magmoxling", "Veldfawn", "Fluttox"], "pages": [{"img": "img/stories/wind_1.webp", "lines": ["One morning, Veldfawn came running.", "“The moonflowers open tonight! They open only one night a year. But they grow across the stream!”"], "fx": ["", ""], "bed": "birds", "box": [["flickcub", 13.8, 25.7, 17.1, 34.3], ["veldfawn", 31.3, 21.7, 18.3, 41.2], ["magmoxling", 1.3, 53.8, 19.1, 32.6], ["fluttox", 21.9, 66.2, 8.0, 20.1]], "drops": [], "voice": [true, true]}, {"img": "img/stories/wind_2.webp", "lines": ["“Let’s build a bridge!” said Magmoxling.", "Flickcub rolled stones. Veldfawn brought vines. Fluttox showed them where to go.", "“Done! But don’t step on it yet,” said Magmoxling."], "fx": ["", "knock", ""], "bed": "birds", "box": [["magmoxling", 12.3, 32.0, 24.5, 32.6], ["veldfawn", 34.7, 37.3, 20.4, 37.1], ["flickcub", 1.2, 53.2, 18.1, 35.5], ["fluttox", 63.1, 30.1, 11.1, 21.4]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/wind_3.webp", "lines": ["Everyone took a nap. Everyone but Flickcub.", "Swish! went its tail. Flickcub ran. Flickcub jumped... POUNCE!", "Wobble, wobble... CRASH!"], "fx": ["", "whoosh", "crash"], "bed": "birds", "box": [["veldfawn", 24.7, 38.9, 14.7, 21.7], ["magmoxling", 7.0, 43.4, 16.0, 18.4], ["fluttox", 20.8, 56.3, 7.6, 16.9], ["flickcub", 42.7, 21.2, 21.8, 53.8]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/wind_4.webp", "lines": ["“What happened?” asked the friends.", "Flickcub’s tummy felt as heavy as a stone. “It was... the wind,” it said.", "“Maybe I flapped my wings in my sleep,” said Fluttox in a tiny voice. “Maybe I made the wind.”"], "fx": ["", "", ""], "bed": "birds", "box": [["veldfawn", 22.5, 22.1, 17.5, 42.6], ["magmoxling", 2.2, 37.8, 19.6, 36.6], ["flickcub", 68.3, 35.5, 23.0, 44.6], ["fluttox", 20.3, 66.1, 10.3, 20.8]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/wind_5.webp", "lines": ["Flickcub peeked at its tail. When the wind blows, its flame always leans. But the flame stood straight up.", "There was no wind. And now Fluttox was sad."], "fx": ["", ""], "bed": "birds", "box": [["fluttox", 9.2, 52.9, 14.0, 28.4], ["flickcub", 64.3, 25.2, 29.9, 64.1]], "drops": [], "voice": [true, true]}, {"img": "img/stories/wind_6.webp", "lines": ["Flickcub took a deep breath. “It wasn’t the wind, and it wasn’t Fluttox. It was me. I was scared to tell you. I’m sorry.”", "“Thank you for telling us,” said Magmoxling.", "“How can I help fix it?” asked Flickcub."], "fx": ["", "", ""], "bed": "birds", "box": [["veldfawn", 22.6, 22.1, 17.3, 42.6], ["magmoxling", 1.3, 37.8, 21.4, 36.6], ["flickcub", 69.5, 35.5, 20.5, 45.8], ["fluttox", 21.3, 66.1, 8.3, 20.8]], "drops": [], "voice": [true, true, true]}, {"img": "img/stories/wind_7.webp", "lines": ["This time, Flickcub went slowly. One stone. Tap, tap. Two stones. Tap, tap.", "And everyone came to help."], "fx": ["tap", ""], "bed": "birds", "box": [["fluttox", 60.2, 43.6, 10.3, 23.3], ["magmoxling", 19.6, 32.6, 26.7, 35.5], ["veldfawn", 0.3, 42.1, 23.4, 42.6], ["flickcub", 79.1, 52.1, 19.3, 37.8]], "drops": [], "voice": [true, true]}, {"img": "img/stories/wind_8.webp", "lines": ["That night, the moonflowers opened. Fluttox did three happy flips. Whoosh! Flickcub’s flame leaned to one side.", "“Now THAT was the wind!” said Flickcub. And everyone laughed."], "fx": ["magic", "whoosh"], "bed": "", "box": [["magmoxling", 65.5, 43.5, 15.7, 33.2], ["veldfawn", 82.6, 44.9, 15.1, 39.8], ["flickcub", 48.0, 49.8, 17.4, 36.6], ["fluttox", 37.4, 22.8, 14.5, 29.9]], "drops": [], "voice": [true, true]}], "talk": ["How did Fluttox feel when Flickcub said it was the wind?", "What did Flickcub do after saying sorry?", "When is it hard to tell the truth? What can help?"]}],N={"flickcub": "Flickcub", "magmoxling": "Magmoxling", "veldfawn": "Veldfawn", "fluttox": "Fluttox", "sparkusk": "Sparkusk", "azukit": "Azukit"},$=function(i){return document.getElementById(i)},b=null,p=0,run=0,playing=false,fx=true,bed='',count=0;
+var root=$('st'),A={};
+function au(k,src,loop){var a=A[k]||(A[k]=document.createElement('audio'));if(!a.parentNode)root.appendChild(a);a.preload='auto';a.loop=!!loop;if(src&&a.dataset.s!==src){a.dataset.s=src;a.src=src}return a}
+function sfx(n,ch,v){if(!fx||!n)return Promise.resolve();var a=au(ch||'fx','audio/stories/fx/'+n+'.mp3');a.volume=v||.8;try{a.currentTime=0}catch(e){}return new Promise(function(ok){var d=setTimeout(ok,3500);function f(){clearTimeout(d);ok()}a.onended=f;a.onerror=f;a.play().catch(f)})}
+function setBed(n){var a=A.bed;if(!fx||!n){if(a)a.pause();bed='';return}if(bed===n&&a&&!a.paused)return;bed=n;a=au('bed','audio/stories/fx/'+n+'.mp3',true);a.volume=.45;a.play().catch(function(){bed=''})}
+function hush(on){var m=window.KMM&&KMM.audio;if(m&&!m.paused)m.volume=on?.07:.35}
+function quiet(){run++;playing=false;if(A.vo)A.vo.pause();if(window.speechSynthesis)speechSynthesis.cancel();hush(false);$('play').textContent=p<b.pages.length?'Read to me':'Read again';document.querySelectorAll('#tx p.on').forEach(function(x){x.classList.remove('on')})}
+function stopAll(){if(b)quiet();Object.keys(A).forEach(function(k){A[k].pause()});bed=''}
+function device(t){return new Promise(function(ok){if(!window.speechSynthesis)return setTimeout(ok,t.length*70);var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.88;u.pitch=1.08;var d=setTimeout(ok,3000+t.length*130);u.onend=u.onerror=function(){clearTimeout(d);ok()};speechSynthesis.speak(u)})}
+function voice(i){var g=b.pages[p];if(!g.voice[i])return device(g.lines[i]);var a=au('vo','audio/stories/'+b.id+'/'+(p+1)+'_'+i+'.mp3');a.volume=1;try{a.currentTime=0}catch(e){}return new Promise(function(ok){a.onended=ok;a.onerror=function(){device(g.lines[i]).then(ok)};a.play().catch(ok)})}
+function wait(ms){return new Promise(function(ok){setTimeout(ok,ms)})}
+function read(){var me=++run;playing=true;$('play').textContent='Pause';hush(true);setBed(b.pages[p].bed);
+ (function line(i){if(me!==run)return;var g=b.pages[p],ps=$('tx').children;[].forEach.call(ps,function(x,k){x.classList.toggle('on',k===i)});
+  if(i>=g.lines.length){wait(900).then(function(){if(me!==run)return;show(p+1);if(p<b.pages.length){read()}else{quiet()}});return}
+  voice(i).then(function(){if(me===run)return sfx(g.fx[i])}).then(function(){return wait(260)}).then(function(){line(i+1)})})(0)}
+function cry(n,el){el.classList.add('on');setTimeout(function(){el.classList.remove('on')},1400);var a=au('cry','audio/'+n+'_1.mp3');a.volume=.8;try{a.currentTime=0}catch(e){}a.play().catch(function(){})}
+function show(i){p=Math.max(0,Math.min(b.pages.length,i));var last=p===b.pages.length;$('pg').hidden=last;$('end').hidden=!last;$('prev').disabled=p===0;$('next').textContent=last?'All stories':'Next';$('num').textContent=last?'The End':(p+1)+' / '+b.pages.length;$('play').textContent=last?'Read again':(playing?'Pause':'Read to me');
+ if(last){setBed('');return}
+ var g=b.pages[p],pic=$('pic');$('im').src=g.img;$('im').alt=g.box.map(function(x){return N[x[0]]}).join(', ')+' at '+b.land;pic.querySelectorAll('button').forEach(function(x){x.remove()});
+ g.box.forEach(function(x){var h=document.createElement('button');h.type='button';h.className='hot';h.dataset.n=N[x[0]];h.setAttribute('aria-label','Hear '+N[x[0]]);h.style.cssText='left:'+x[1]+'%;top:'+x[2]+'%;width:'+x[3]+'%;height:'+x[4]+'%';h.onclick=function(){cry(x[0],h)};pic.appendChild(h)});
+ count=0;g.drops.forEach(function(d){var h=document.createElement('button');h.type='button';h.className='dr';h.setAttribute('aria-label','Count this drop');h.style.left=d[0]+'%';h.style.top=d[1]+'%';h.onclick=function(){if(h.classList.contains('on'))return;count++;h.classList.add('on');h.textContent=count;h.setAttribute('aria-label','Drop '+count);sfx(count===10?'bloop':'drip','tap')};pic.appendChild(h)});
+ $('tx').innerHTML='';g.lines.forEach(function(l){var e=document.createElement('p');e.textContent=l;$('tx').appendChild(e)});
+ if(b.pages[p+1]){new Image().src=b.pages[p+1].img}}
+function turn(d){var was=playing;quiet();if(d>0&&p===b.pages.length){close();return}sfx('page','tap');show(p+d);if(p<b.pages.length){setBed(b.pages[p].bed);if(was)read()}}
+function open_(x){b=x;p=0;$('shelf').hidden=true;$('rd').hidden=false;var m=document.querySelector('.mus');if(m)$('fx').before(m);$('ti').textContent=b.title;
+ $('end').innerHTML='<h3>The End</h3><p>Now talk about it together:</p><ol>'+b.talk.map(function(q){return '<li>'+q+'</li>'}).join('')+'</ol>';show(0);setBed(b.pages[0].bed);$('rd').scrollIntoView();$('ti').focus({preventScroll:true})}
+function close(){stopAll();var m=document.querySelector('.mus');if(m)document.body.appendChild(m);$('rd').hidden=true;$('shelf').hidden=false;window.scrollTo(0,0)}
+B.forEach(function(x){var e=document.createElement('button');e.type='button';e.className='bk';e.innerHTML='<img src="'+x.cover+'" alt=""><span class="t">'+x.title+'</span><span class="a">'+x.about+', with '+x.who.slice(0,-1).join(', ')+' and '+x.who[x.who.length-1]+'</span><span class="go">Open the story</span>';e.onclick=function(){open_(x)};$('books').appendChild(e)});
+$('back').onclick=close;$('prev').onclick=function(){turn(-1)};$('next').onclick=function(){turn(1)};
+$('play').onclick=function(){if(playing){quiet();return}if(p===b.pages.length)show(0);read()};
+$('fx').onclick=function(){fx=!fx;this.setAttribute('aria-pressed',fx);this.textContent=fx?'Sounds on':'Sounds off';if(!fx){setBed('');if(A.fx)A.fx.pause()}else if(p<b.pages.length)setBed(b.pages[p].bed)};
+document.addEventListener('keydown',function(e){if($('rd').hidden||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft'&&p>0)turn(-1)});
+document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href]');if(l&&!l.target)stopAll()},true);
+window.addEventListener('popstate',stopAll);
+document.addEventListener('visibilitychange',function(){if(document.hidden&&b)stopAll()});
+})();
+</script><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){
+if(window.KMM){window.KMM.page();return}
+var RAF=window.KPAGE?KPAGE.raw.raf:requestAnimationFrame.bind(window);
+var a=new Audio(),V=.35,on=false,b=null,fadeT=0,pos={};a.loop=true;a.volume=V;
+try{on=localStorage.getItem('km_music')==='1'}catch(e){}
+function set(v){on=v;try{localStorage.setItem('km_music',v?'1':'0')}catch(e){}show()}
+function show(){if(!b)return;var p=on&&!a.paused;b.classList.toggle('on',p);b.setAttribute('aria-pressed',p);b.innerHTML=p?'&#127925; Music on':'&#127925; Music'}
+function abs(u){return new URL(u,location.href).href}
+function fade(to,ms,cb){var me=++fadeT,from=a.volume,t0=performance.now();(function st(t){if(me!==fadeT)return;var k=Math.max(0,Math.min(1,(t-t0)/ms));a.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)RAF(st);else if(cb)cb()})(t0)}
+function start(){a.play().then(function(){show();fade(V,700)}).catch(function(){show()})}
+function play(src){src=abs(src);if(a.dataset.s===src){if(a.paused){a.volume=0;start()}else{fade(V,300)}return}
+ var go=function(){if(a.dataset.s)pos[a.dataset.s]=a.currentTime;a.dataset.s=src;a.src=src;a.volume=0;var t=pos[src]||0;if(t){a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);try{a.currentTime=t}catch(e){}})}start()};if(!a.paused&&a.dataset.s)fade(0,500,go);else go()}
+function page(){b=document.querySelector('.mus');if(!b)return;
+ b.onclick=function(){if(on&&!a.paused){fade(0,300,function(){a.pause();show()});set(false)}else{set(true);play(b.dataset.m)}};
+ document.querySelectorAll('[data-land-music]').forEach(function(x){x.onclick=function(){b.dataset.m=x.getAttribute('data-land-music');set(true);play(b.dataset.m)}});
+ if(on)play(b.dataset.m);show()}
+document.addEventListener('kimuro-cry',function(e){var c=e.detail;fade(.08,150);function back(){fade(V,600)}c.addEventListener('ended',back);c.addEventListener('error',back)});
+window.KMM={page:page,audio:a};page();
+/* soft page change: the page content is swapped without reloading, so the music never stops */
+var busy=false,PF={};
+function get(url){url=url.split('#')[0];if(!PF[url])PF[url]=fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||'html'))throw 0;return r.text()}).catch(function(e){delete PF[url];throw e});return PF[url]}
+function near(e){var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target)return;var u=new URL(l.getAttribute('href'),location.href);if(u.origin===location.origin&&/(\.html|\/)$/.test(u.pathname)&&u.pathname!==location.pathname)get(u.href).catch(function(){})}
+document.addEventListener('pointerover',near,{passive:true});document.addEventListener('touchstart',near,{passive:true});document.addEventListener('focusin',near);
+function swap(url,push){if(busy)return;busy=true;document.documentElement.style.cursor='progress';
+ get(url).then(function(h){
+  var d=new DOMParser().parseFromString(h,'text/html');if(!d.body||!d.querySelector('.mus'))throw 0;
+  if(push)history.pushState({km:1},'',url);
+  document.title=d.title;var mh=d.querySelector('meta[name=description]'),m0=document.querySelector('meta[name=description]');if(mh&&m0)m0.setAttribute('content',mh.getAttribute('content'));
+  d.querySelectorAll('link[rel=stylesheet]').forEach(function(l){var h2=abs(l.getAttribute('href'));if(![].some.call(document.querySelectorAll('link[rel=stylesheet]'),function(x){return x.href===h2})){var n=document.createElement('link');n.rel='stylesheet';n.href=h2;document.head.appendChild(n)}});
+  if(window.KPAGE)KPAGE.next();
+  [].slice.call(document.head.querySelectorAll('style')).forEach(function(x){x.remove()});[].slice.call(d.head.querySelectorAll('style')).forEach(function(x){document.head.appendChild(x.cloneNode(true))});
+  var B=document.body;[].slice.call(B.attributes).forEach(function(x){B.removeAttribute(x.name)});[].slice.call(d.body.attributes).forEach(function(x){B.setAttribute(x.name,x.value)});
+  B.innerHTML=d.body.innerHTML;
+  B.querySelectorAll('script').forEach(function(sc){var ty=sc.getAttribute('type');if(ty&&!/javascript|module/.test(ty))return;var n=document.createElement('script');if(sc.getAttribute('src')){n.src=abs(sc.getAttribute('src'));n.async=false}else n.text=sc.text;sc.replaceWith(n)});
+  var hs=new URL(url).hash,el=hs&&document.getElementById(decodeURIComponent(hs.slice(1)));if(el)el.scrollIntoView();else window.scrollTo(0,0);busy=false;document.documentElement.style.cursor=''
+ }).catch(function(){busy=false;document.documentElement.style.cursor='';location.href=url})}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.target||l.hasAttribute('download'))return;
+ var u=new URL(l.getAttribute('href'),location.href);if(u.origin!==location.origin||!/(\.html|\/)$/.test(u.pathname))return;
+ if(u.pathname===location.pathname&&u.search===location.search){if(u.hash)return}
+ e.preventDefault();swap(u.href,true)});
+history.scrollRestoration='manual';
+window.addEventListener('popstate',function(){swap(location.href,false)});
+});</script><script>(window.KPAGE?KPAGE.keep:function(f){f()})(function(){(function(){
+/* Living backgrounds (owner 2.12.2026): the place moves, the creature never does. Masks + settings: img/alive/ (scenes_art/alive_masks.py). */
+if(window.KAL){window.KAL.scan();return;}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){window.KAL={scan:function(){}};return;}
+var VS='attribute vec2 p;varying vec2 uv;uniform vec4 C;void main(){vec2 q=vec2(p.x*.5+.5,.5-p.y*.5);uv=C.xy+q*C.zw;gl_Position=vec4(p,0,1);}';
+var FS='precision highp float;varying vec2 uv;uniform sampler2D I,M;uniform float t;uniform vec4 U,G,F;'+
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}'+
+'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}'+
+'float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=.5;}return s;}'+
+'void main(){vec4 m=texture2D(M,uv);float mv=1.-m.a;vec2 d=vec2(0);'+
+'d+=m.r*vec2(fb(uv*6.+vec2(t*.3,0.))-.5+.35*sin(uv.y*18.+t*1.1)*G.w,fb(uv*6.+vec2(9.,t*.25))-.5)*.008;'+
+'d+=m.g*vec2(fb(uv*vec2(3.,5.)+t*U.xy)-.5,fb(uv*vec2(3.,5.)+vec2(5.,3.)+t*U.xy)-.5)*.022;'+
+'d.x+=m.b*F.x*sin(uv.y*160.-t*7.)*.0012;'+
+'vec4 c=texture2D(I,uv+d*mv);float pu=.5+.5*sin(t*1.7+fb(uv*5.+t*.2)*7.);'+
+'if(U.z>.5)c.rgb+=m.b*mv*pu*G.rgb*1.1;'+
+'c.rgb+=m.b*mv*pow(n(uv*90.+t*1.3),8.)*1.2*step(.9,G.r*G.g*G.b+.1);'+
+'if(F.y>0.){float r=pow(max(0.,sin((uv.x-uv.y*.45)*14.+t*.25+fb(uv*1.5)*2.)),8.)*(1.-uv.y*.7);c.rgb+=r*.08*F.y*vec3(1.,.95,.75);}'+
+'if(F.z>0.){float ca=pow(abs(sin(fb(uv*9.+vec2(t*.2,t*.15))*9.)),12.);c.rgb+=F.z*mv*ca*vec3(.3,.4,.3)*(1.-uv.y*.6);}'+
+'if(F.w>0.){float fl=pow(max(0.,sin(t*.7)*sin(t*2.3+1.)),24.);c.rgb+=F.w*fl*.35*(1.2-uv.y);}'+
+'gl_FragColor=vec4(c.rgb,1.);}';
+var MAN=null,manP=null,live=[],MAX=4;
+function man(root){if(!manP)manP=fetch(root+'img/alive/alive.json').then(function(r){return r.json()}).then(function(j){MAN=j;return j}).catch(function(){MAN={};return MAN});return manP;}
+function info(img){var s=img.src||img.currentSrc,m=s.match(/^(.*\/)img\/(scenes|lands|guardians|spirits|evil)\/([^\/?#]+)\.(webp|jpg)/);if(!m||/_s$/.test(m[3]))return null;
+ var pre={lands:'land_',guardians:'gd_',spirits:'sp_',evil:'ev_'}[m[2]]||'',name=pre+m[3];
+ return{root:m[1],name:name,mask:m[1]+'img/alive/'+name+'.png',src:s,cover:m[2]=='scenes'||getComputedStyle(img).objectFit=='cover'};}
+function R(a,b){return a+Math.random()*(b-a)}
+function spawn(k,W,H,init){var p={x:R(0,W),y:init?R(0,H):0,f:R(0,6),r:R(.8,2.6),a:R(0,6)};
+ if(k=='embers'||k=='sparks'){p.y=init?p.y:H+8;p.vx=R(-.2,.2);p.vy=R(-1.4,-.4);}
+ else if(k=='ash'){p.y=init?p.y:H+8;p.vx=R(-.3,.3);p.vy=R(-.6,-.2);p.r=R(.8,2);}
+ else if(k=='snow'){p.x=init?p.x:R(-W*.3,W);p.y=init?p.y:-8;p.vx=R(1.2,3);p.vy=R(.8,2.4);p.r=R(.6,3);}
+ else if(k=='rain'){p.x=init?p.x:R(-W*.2,W);p.y=init?p.y:-20;p.vx=R(1.5,2.5);p.vy=R(9,14);p.r=R(6,14);}
+ else if(k=='bubbles'){p.y=init?p.y:H+8;p.vx=0;p.vy=R(-1.1,-.35);p.r=R(1.5,5);}
+ else if(k=='sand'||k=='wind'){p.x=init?p.x:-20;p.y=R(0,H);p.vx=R(2.5,5.5);p.vy=R(-.3,.4);p.r=k=='wind'?R(20,50):R(.6,1.8);}
+ else if(k=='leaves'||k=='petals'){p.y=init?p.y:-8;p.vx=R(-.4,.6);p.vy=R(.4,1.1);p.r=R(3,6);}
+ else{p.y=init?p.y:R(H*.2,H);p.vx=R(-.25,.25);p.vy=R(-.25,.15);p.r=k=='wisps'?R(12,26):R(1.2,2.6);}
+ return p;}
+var NUM={embers:70,ash:40,sparks:45,snow:160,rain:120,bubbles:45,sand:120,wind:14,leaves:22,petals:26,fireflies:30,motes:45,sparkles:40,wisps:10};
+function drawP(cx,ps,k,W,H,t,dp){cx.clearRect(0,0,W,H);cx.globalCompositeOperation=(k=='snow'||k=='leaves'||k=='petals'||k=='rain'||k=='ash'||k=='sand')?'source-over':'lighter';
+ for(var i=0;i<ps.length;i++){var p=ps[i];p.f+=.05;p.x+=(p.vx+(k=='embers'||k=='bubbles'?Math.sin(p.f)*.4:0))*dp;p.y+=p.vy*dp;
+  if(k=='leaves'||k=='petals'){p.x+=Math.sin(p.f)*.8*dp;p.a+=.03;}
+  if(k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps'){p.x+=Math.sin(p.f*.7)*.4;p.y+=Math.cos(p.f*.5)*.3;}
+  var out=p.y<-30||p.y>H+30||p.x<-60||p.x>W+60;if(out){ps[i]=spawn(k,W,H,k=='fireflies'||k=='motes'||k=='sparkles'||k=='wisps');continue;}
+  var r=p.r*dp,a;cx.beginPath();
+  if(k=='embers'||k=='sparks'){a=.5+.5*Math.sin(p.f*3);cx.fillStyle='rgba(255,'+(140+a*80|0)+','+(k=='sparks'?120:40)+','+(.3+a*.6)+')';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='ash'){cx.fillStyle='rgba(60,55,55,.5)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='snow'){cx.fillStyle='rgba(255,255,255,'+(.35+p.r/6)+')';cx.arc(p.x,p.y,r*.8,0,7);cx.fill();}
+  else if(k=='rain'){cx.strokeStyle='rgba(200,215,255,.35)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*1.2*dp,p.y-r);cx.stroke();}
+  else if(k=='bubbles'){cx.strokeStyle='rgba(220,250,255,.5)';cx.lineWidth=dp;cx.arc(p.x,p.y,r,0,7);cx.stroke();}
+  else if(k=='sand'){cx.fillStyle='rgba(235,195,130,.55)';cx.arc(p.x,p.y,r,0,7);cx.fill();}
+  else if(k=='wind'){cx.strokeStyle='rgba(255,255,255,.18)';cx.lineWidth=dp;cx.moveTo(p.x,p.y);cx.quadraticCurveTo(p.x-r*.5,p.y-4*dp,p.x-r,p.y);cx.stroke();}
+  else if(k=='leaves'||k=='petals'){cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=k=='leaves'?'rgba(120,170,60,.85)':'rgba(255,180,210,.85)';cx.ellipse(0,0,r,r*.45,0,0,7);cx.fill();cx.restore();}
+  else{a=Math.max(0,Math.sin(p.f*.8));var col=k=='fireflies'?'230,255,150':k=='wisps'?'200,190,255':k=='sparkles'?'230,240,255':'255,245,200';var R2=r*(k=='wisps'?1:4);
+   var g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,R2);g.addColorStop(0,'rgba('+col+','+(a*(k=='wisps'?.25:.9))+')');g.addColorStop(1,'rgba('+col+',0)');cx.fillStyle=g;cx.arc(p.x,p.y,R2,0,7);cx.fill();}
+ }cx.globalCompositeOperation='source-over';}
+function start(img){if(img.__kal||live.length>=MAX)return;if(img.id!='sci'&&!img.closest('.land')&&(img.offsetWidth<220||img.id=='scb'||img.classList.contains('bg')||img.closest('.schero,.evo,.grid,.card')))return;if(img.id!='sci'&&!img.closest('.land')&&(img.parentNode.innerText||'').trim())return;var I=info(img);if(!I)return;img.__kal=1;
+ man(I.root).then(function(M){var S=M[I.name];if(!S||!img.isConnected||live.length>=MAX){img.__kal=0;return;}
+  var box=img.parentNode,cv=document.createElement('canvas'),pc=document.createElement('canvas');
+  if(getComputedStyle(box).position=='static')box.style.position='relative';
+  var cs=getComputedStyle(img);[cv,pc].forEach(function(c){c.setAttribute('aria-hidden','true');c.style.cssText='position:absolute;left:'+img.offsetLeft+'px;top:'+img.offsetTop+'px;width:'+img.offsetWidth+'px;height:'+img.offsetHeight+'px;pointer-events:none;border-radius:inherit;animation:'+cs.animation;});
+  var gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl){img.__kal=0;return;}
+  function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+  var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){img.__kal=0;return;}gl.useProgram(pr);
+  var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  var pl=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(pl);gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+  function U(n){return gl.getUniformLocation(pr,n)}gl.uniform1i(U('I'),0);gl.uniform1i(U('M'),1);
+  function tex(u,im){var t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);
+   [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.LINEAR)});
+   [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(function(q){gl.texParameteri(gl.TEXTURE_2D,q,gl.CLAMP_TO_EDGE)});gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);}
+  function ld(s){return new Promise(function(ok,no){var i=new Image();i.crossOrigin='anonymous';i.onload=function(){ok(i)};i.onerror=no;i.src=s})}
+  var st={img:img,cv:cv,pc:pc,gl:gl,on:false,ps:[],k:S.p,iw:1,ih:1};live.push(st);
+  function setp(S){gl.uniform4f(U('U'),S.u[0],S.u[1],S.u[2],0);gl.uniform4f(U('G'),S.g[0],S.g[1],S.g[2],S.sw=='water'?1:0);gl.uniform4f(U('F'),S.f[0],S.f[1],S.f[2],S.f[3]);st.k=S.p;st.ps=[];}
+  function load(I){return Promise.all([ld(I.src),ld(I.mask)]).then(function(a){tex(0,a[0]);tex(1,a[1]);st.iw=a[0].naturalWidth;st.ih=a[0].naturalHeight;st.cover=I.cover;})}
+  setp(S);load(I).then(function(){box.insertBefore(cv,img.nextSibling);box.insertBefore(pc,cv.nextSibling);st.on=true;}).catch(function(){stop(st)});
+  st.mo=new MutationObserver(function(){var J=info(img);if(!J||!MAN[J.name]){stop(st);return;}st.on=false;cv.style.visibility=pc.style.visibility='hidden';setp(MAN[J.name]);var tk=st.tk=(st.tk||0)+1;load(J).then(function(){if(tk!==st.tk||st.dead)return;cv.style.visibility=pc.style.visibility='';st.on=true})});
+  st.mo.observe(img,{attributes:true,attributeFilter:['src']});
+  st.U=U;});}
+function stop(st){st.on=false;st.dead=true;if(st.mo)st.mo.disconnect();var e=st.gl.getExtension('WEBGL_lose_context');if(e)e.loseContext();
+ [st.cv,st.pc].forEach(function(c){if(c.parentNode)c.parentNode.removeChild(c)});st.img.__kal=0;live=live.filter(function(x){return x!==st});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)start(e.target);else live.filter(function(s){return s.img===e.target}).forEach(stop);})},{rootMargin:'100px'});
+var t0=performance.now();
+function frame(){(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);if(document.hidden)return;var t=(performance.now()-t0)/1000;
+ live.slice().forEach(function(st){if(!st.img.isConnected){stop(st);return}if(!st.on)return;var img=st.img,dpr=Math.min(devicePixelRatio||1,1.5),w=img.offsetWidth,h=img.offsetHeight;if(!w||!h)return;
+  var W=Math.round(w*dpr),H=Math.round(h*dpr),cv=st.cv,pc=st.pc,gl=st.gl;
+  if(cv.width!=W||cv.height!=H){cv.width=pc.width=W;cv.height=pc.height=H;[cv,pc].forEach(function(c){c.style.left=img.offsetLeft+'px';c.style.top=img.offsetTop+'px';c.style.width=w+'px';c.style.height=h+'px'});gl.viewport(0,0,W,H);st.ps=[];}
+  var ca=w/h,ia=st.iw/st.ih,ox=0,oy=0,sx=1,sy=1;if(st.cover){if(ca>ia){sy=ia/ca;oy=(1-sy)*.12}else{sx=ca/ia;ox=(1-sx)*.5}}
+  gl.uniform4f(st.U('C'),ox,oy,sx,sy);gl.uniform1f(st.U('t'),t);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  if(!st.ps.length){var n=Math.round((NUM[st.k]||40)*Math.min(1.6,Math.max(.5,w*h/(460*690))));for(var i=0;i<n;i++)st.ps.push(spawn(st.k,W,H,true));}
+  drawP(st.pc.getContext('2d'),st.ps,st.k,W,H,t,W/460);});}
+(window.KPAGE?KPAGE.raw.raf:requestAnimationFrame)(frame);
+function scan(){document.querySelectorAll('#sci, .land img, img[src*="img/lands/"], img[src*="img/scenes/"], img[src*="img/guardians/"], img[src*="img/spirits/"], img[src*="img/evil/"]').forEach(function(i){if(!i.__kio&&(i.id=='sci'||i.closest('.land')||(i.id!='scb'&&!i.classList.contains('bg')&&!i.closest('.schero,.evo,.grid,.card')&&(i.offsetWidth>=220||!i.complete)))){i.__kio=1;io.observe(i)}});}
+window.KAL={scan:scan};scan();
+})();
+})</script></body></html>
